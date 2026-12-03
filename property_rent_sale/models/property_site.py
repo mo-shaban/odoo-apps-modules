@@ -13,8 +13,7 @@ class PropertySiteSetting(models.Model):
     _description = 'Website Settings'
 
     name = fields.Char(default='Website Settings', required=True)
-    brand_name = fields.Char('Brand Name', translate=True,
-                             help='Shown in the footer and greetings. Leave empty to use the company name.')
+    brand_name = fields.Char('Brand Name', translate=True, default='Nova Estates')
     tagline = fields.Char('Tagline', translate=True)
     footer_about = fields.Text('Footer Description', translate=True)
     copyright_text = fields.Char('Copyright Text', translate=True,
@@ -65,10 +64,6 @@ class PropertySiteSetting(models.Model):
             record = self.sudo().create({})
         return record
 
-    @api.model
-    def get_brand_name(self):
-        return self.get_site().brand_name or self.env.company.name
-
     def get_formview_action(self):
         self.ensure_one()
         return {'type': 'ir.actions.act_window', 'res_model': self._name, 'res_id': self.id,
@@ -78,8 +73,7 @@ class PropertySiteSetting(models.Model):
         """Footer copyright line with the current year."""
         self.ensure_one()
         from datetime import date  # local import keeps the module import light
-        name = self.copyright_text or self.brand_name or self.env.company.name or ''
-        return f'© {date.today().year} {name}'.strip()
+        return f'© {date.today().year} {self.copyright_text or self.brand_name or ""}'.strip()
 
     @staticmethod
     def _darken(hex_color, amount=0.14):

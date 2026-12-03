@@ -151,7 +151,7 @@
                         <p class="prs-hello"><t t-if="user_name">Welcome back,</t><t t-else="">Welcome to</t> <t t-out="user_name or company_name"/></p>
                         <span class="prs-eyebrow">Property management and real estate</span>
                         <h1>Exceptional Properties. Smarter Management.</h1>
-                        <p class="lead">We help owners, landlords, tenants and investors rent, buy and manage property with verified listings, clear contracts and responsive support.</p>
+                        <p class="lead">Nova Estates helps owners, landlords, tenants and investors rent, buy and manage property with verified listings, clear contracts and responsive support.</p>
                         <div class="prs-hero-cta">
                             <a class="prs-btn prs-btn-sale" href="/properties">Explore Properties
                                 <t t-set="icon" t-value="'arrow'"/><t t-call="property_rent_sale.prs_icon"/></a>

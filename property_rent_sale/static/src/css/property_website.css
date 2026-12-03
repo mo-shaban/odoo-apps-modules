@@ -1,5 +1,5 @@
 :root {
-    /* Theme palette (defaults; each company can change them in Website Settings) */
+    /* Nova Estates palette */
     --prs-brand: #142C3D;
     --prs-brand-dark: #0D1F2B;
     --prs-navy: #142C3D;
@@ -362,7 +362,7 @@ header.o_header_standard .nav-link, header.o_header_standard .navbar-brand { col
 #footer.prs-footer .prs-footer-bottom { color: var(--prs-footer-text); }
 
 /* =====================================================================
-   Theme v2: components, typography, RTL and accessibility
+   Nova Estates theme v2: components, typography, RTL and accessibility
    ===================================================================== */
 .prs-page, #footer.prs-footer, header.o_header_standard {
     font-family: var(--prs-font);

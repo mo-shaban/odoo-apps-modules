@@ -1798,6 +1798,13 @@ msgid "Make Available"
 msgstr "اجعله متاحاً"
 
 #. module: property_rent_sale
+#: model:ir.module.module,summary:base.module_property_rent_sale
+msgid ""
+"Manage properties for rent and sale: leases, rent invoicing, sales, "
+"maintenance, commissions, and a public property website with tenant portal."
+msgstr "إدارة العقارات للإيجار والبيع: عقود الإيجار، وفوترة الإيجارات، والمبيعات، والصيانة، والعمولات، وموقع عام للعقارات مع بوابة للمستأجرين."
+
+#. module: property_rent_sale
 #: model:res.groups,name:property_rent_sale.group_property_manager
 msgid "Manager"
 msgstr "المدير"
@@ -2090,6 +2097,14 @@ msgstr "غير مفوترة"
 #: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__notes
 msgid "Notes"
 msgstr "ملاحظات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Nova Estates helps owners, landlords, tenants and investors rent, buy and "
+"manage property with verified listings, clear contracts and responsive "
+"support."
+msgstr "تساعد Nova Estates الملاك والمؤجرين والمستأجرين والمستثمرين على تأجير العقارات وشرائها وإدارتها، مع عقارات موثّقة وعقود واضحة ودعم سريع."
 
 #. module: property_rent_sale
 #: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_needaction_counter
@@ -2718,13 +2733,6 @@ msgid "Rent Schedule Line"
 msgstr "بند جدول الإيجار"
 
 #. module: property_rent_sale
-#: model:ir.module.module,summary:base.module_property_rent_sale
-msgid ""
-"Rent and sell property: leases, invoices, sales, maintenance and a public "
-"website."
-msgstr "تأجير العقارات وبيعها: عقود وفواتير ومبيعات وصيانة وموقع عام."
-
-#. module: property_rent_sale
 #. odoo-javascript
 #: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
 msgid "Rent due"
@@ -3121,12 +3129,6 @@ msgstr "عرض على الخريطة"
 #: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__copyright_text
 msgid "Shown at the bottom of the footer. The year is added automatically."
 msgstr "يظهر أسفل التذييل. تُضاف السنة تلقائياً."
-
-#. module: property_rent_sale
-#: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__brand_name
-msgid ""
-"Shown in the footer and greetings. Leave empty to use the company name."
-msgstr "يظهر في التذييل والتحيات. اتركه فارغاً لاستخدام اسم الشركة."
 
 #. module: property_rent_sale
 #: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
@@ -3552,13 +3554,6 @@ msgstr "فيلا"
 #: model:ir.model.fields,field_description:property_rent_sale.field_property_property__website_published
 msgid "Visible on current website"
 msgstr "مرئي على الموقع الحالي"
-
-#. module: property_rent_sale
-#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
-msgid ""
-"We help owners, landlords, tenants and investors rent, buy and manage "
-"property with verified listings, clear contracts and responsive support."
-msgstr "نساعد الملاك والمؤجرين والمستأجرين والمستثمرين على تأجير العقارات وشرائها وإدارتها، مع عقارات موثّقة وعقود واضحة ودعم سريع."
 
 #. module: property_rent_sale
 #: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__source__website

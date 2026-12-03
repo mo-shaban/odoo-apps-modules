@@ -36,7 +36,7 @@
                 <div class="container">
                     <div class="row g-4 prs-footer-main">
                         <div class="col-lg-4">
-                            <div class="prs-footer-brand"><t t-out="prs_site.brand_name or request.env.company.name"/></div>
+                            <div class="prs-footer-brand"><t t-out="prs_site.brand_name"/></div>
                             <p class="prs-footer-about" t-if="prs_site.footer_about"><t t-out="prs_site.footer_about"/></p>
                             <div class="prs-footer-social">
                                 <a t-if="prs_site.facebook_url" t-att-href="prs_site.facebook_url" target="_blank" rel="noopener">Facebook</a>

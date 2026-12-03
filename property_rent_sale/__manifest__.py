@@ -1,8 +1,10 @@
 # Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details.
 {
     'name': 'Property Rent & Sale',
-    'version': '20.0.2.0.5',
+    'version': '20.0.2.0.4',
     'category': 'Real Estate/Property',
+    'author': 'Mohamed Shaban',
+    'support': 'mohamedshabansalama67@gmail.com',
     'summary': 'Rent and sell property: leases, invoices, sales, maintenance and a public website.',
     'description': """
 Property Rent & Sale
@@ -16,8 +18,6 @@ Property Rent & Sale
 * Public website: searchable property listing, property pages, enquiry form.
 * Tenant portal: view leases, rent schedule, and raise maintenance requests.
 """,
-    'author': 'Mohamed Shaban',
-    'support': 'muahmmedshaban153@gmail.com',
     'license': 'OPL-1',
     'depends': [
         'account',
@@ -58,14 +58,7 @@ Property Rent & Sale
     'demo': [
         'demo/demo_data.xml',
     ],
-    'images': [
-        'static/description/banner.png',
-        'static/description/icon.png',
-        'static/description/screenshot_home.png',
-        'static/description/screenshot_listing.png',
-        'static/description/screenshot_property.png',
-        'static/description/screenshot_dashboard.png',
-    ],
+    'images': ['static/description/banner.png'],
     'post_init_hook': 'post_init_hook',
     'price': 249.00,
     'currency': 'USD',
