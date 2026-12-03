@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 08:46+0000\n"
-"PO-Revision-Date: 2026-10-25 08:46+0000\n"
+"POT-Creation-Date: 2026-10-24 17:20+0000\n"
+"PO-Revision-Date: 2026-10-24 17:20+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -1826,6 +1826,13 @@ msgid "Make Available"
 msgstr ""
 
 #. module: property_rent_sale
+#: model:ir.module.module,summary:base.module_property_rent_sale
+msgid ""
+"Manage properties for rent and sale: leases, rent invoicing, sales, "
+"maintenance, commissions, and a public property website with tenant portal."
+msgstr ""
+
+#. module: property_rent_sale
 #: model:res.groups,name:property_rent_sale.group_property_manager
 msgid "Manager"
 msgstr ""
@@ -2117,6 +2124,14 @@ msgstr ""
 #. module: property_rent_sale
 #: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__notes
 msgid "Notes"
+msgstr ""
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Nova Estates helps owners, landlords, tenants and investors rent, buy and "
+"manage property with verified listings, clear contracts and responsive "
+"support."
 msgstr ""
 
 #. module: property_rent_sale
@@ -2746,13 +2761,6 @@ msgid "Rent Schedule Line"
 msgstr ""
 
 #. module: property_rent_sale
-#: model:ir.module.module,summary:base.module_property_rent_sale
-msgid ""
-"Rent and sell property: leases, invoices, sales, maintenance and a public "
-"website."
-msgstr ""
-
-#. module: property_rent_sale
 #. odoo-javascript
 #: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
 msgid "Rent due"
@@ -3148,12 +3156,6 @@ msgstr ""
 #. module: property_rent_sale
 #: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__copyright_text
 msgid "Shown at the bottom of the footer. The year is added automatically."
-msgstr ""
-
-#. module: property_rent_sale
-#: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__brand_name
-msgid ""
-"Shown in the footer and greetings. Leave empty to use the company name."
 msgstr ""
 
 #. module: property_rent_sale
@@ -3593,13 +3595,6 @@ msgstr ""
 #. module: property_rent_sale
 #: model:ir.model.fields,field_description:property_rent_sale.field_property_property__website_published
 msgid "Visible on current website"
-msgstr ""
-
-#. module: property_rent_sale
-#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
-msgid ""
-"We help owners, landlords, tenants and investors rent, buy and manage "
-"property with verified listings, clear contracts and responsive support."
 msgstr ""
 
 #. module: property_rent_sale

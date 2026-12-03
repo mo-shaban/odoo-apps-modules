@@ -54,7 +54,7 @@ same request from the mobile app:
   reserve the sale (property becomes Reserved) after checking the request.
 Requests entered by staff in the backend do not create drafts automatically.
 
-## Visual design (theme)
+## Visual design (Nova Estates theme)
 - Palette: navy `#142C3D` (primary), champagne gold `#C5A46D` (accent), ivory and white surfaces,
   and success, warning and error colours. Change them under Property > Configuration > Website >
   Website Settings; they apply to every page.
