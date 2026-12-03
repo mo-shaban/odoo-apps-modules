@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <record id="view_property_sale_list" model="ir.ui.view">
+        <field name="name">property.sale.list</field>
+        <field name="model">property.sale</field>
+        <field name="arch" type="xml">
+            <list string="Property Sales" sample="1">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="property_id"/>
+                <field name="buyer_id"/>
+                <field name="sale_price"/>
+                <field name="amount_paid" optional="show"/>
+                <field name="commission_amount" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'" decoration-info="state == 'confirmed'" decoration-warning="state == 'invoiced'" decoration-muted="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_property_sale_form" model="ir.ui.view">
+        <field name="name">property.sale.form</field>
+        <field name="model">property.sale</field>
+        <field name="arch" type="xml">
+            <form string="Property Sale">
+                <header>
+                    <button name="action_confirm" type="object" string="Reserve" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_create_invoices" type="object" string="Create Invoices" class="btn-primary"
+                            invisible="state != 'confirmed'"/>
+                    <button name="action_mark_sold" type="object" string="Mark as Sold"
+                            invisible="state != 'invoiced'"/>
+                    <button name="action_cancel" type="object" string="Cancel sale" class="btn-link text-danger"
+                            invisible="state not in ('confirmed', 'invoiced')"
+                            confirm="Cancel this sale? The property reservation will be released."/>
+                    <button name="action_reset_to_draft" type="object" string="Reset to Draft"
+                            invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,confirmed,invoiced,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_deposit" type="object" class="oe_stat_button" icon="fa-money"
+                                invisible="not deposit_invoice_id" string="Down Payment"/>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Sale">
+                            <field name="property_id"/>
+                            <field name="buyer_id"/>
+                            <field name="date"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                        <group string="Price &amp; Partial Payment">
+                            <field name="sale_price"/>
+                            <field name="deposit_amount" readonly="state != 'draft'"/>
+                            <field name="amount_paid"/>
+                            <field name="balance_amount"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Commission">
+                            <field name="commission_user_id"/>
+                            <field name="commission_percent"/>
+                            <field name="commission_amount"/>
+                        </group>
+                        <group string="Invoices">
+                            <field name="deposit_invoice_id"/>
+                            <field name="balance_invoice_id"/>
+                        </group>
+                    </group>
+                    <field name="notes" placeholder="Terms, financing details, notes..."/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_property_sale_search" model="ir.ui.view">
+        <field name="name">property.sale.search</field>
+        <field name="model">property.sale</field>
+        <field name="arch" type="xml">
+            <search string="Property Sales">
+                <field name="name"/>
+                <field name="property_id"/>
+                <field name="buyer_id"/>
+                <separator/>
+                <filter string="Reserved" name="reserved" domain="[('state', '=', 'confirmed')]"/>
+                <filter string="Invoiced (awaiting payment)" name="invoiced" domain="[('state', '=', 'invoiced')]"/>
+                <filter string="Completed" name="done" domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter string="Broker / Salesperson" name="group_broker" context="{'group_by': 'commission_user_id'}"/>
+                    <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_property_sale_pivot" model="ir.ui.view">
+        <field name="name">property.sale.pivot</field>
+        <field name="model">property.sale</field>
+        <field name="arch" type="xml">
+            <pivot string="Sales &amp; Commissions">
+                <field name="commission_user_id" type="row"/>
+                <field name="state" type="col"/>
+                <field name="sale_price" type="measure"/>
+                <field name="commission_amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_property_sale" model="ir.actions.act_window">
+        <field name="name">Property Sales</field>
+        <field name="res_model">property.sale</field>
+        <field name="view_mode">list,form,pivot</field>
+        <field name="search_view_id" ref="view_property_sale_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No property sales yet</p>
+            <p>Reserve a property for a buyer, take a down payment, then invoice the balance.</p>
+        </field>
+    </record>
+</odoo>

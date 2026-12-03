@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <template id="portal_my_leases" name="My Leases">
+        <t t-call="portal.portal_layout">
+            <t t-set="breadcrumbs_searchbar" t-value="True"/>
+            <div class="container prs-portal">
+                <h2 class="mb-3">My Leases</h2>
+                <div t-if="not contracts" class="alert alert-info">You have no lease contracts yet.</div>
+                <table t-if="contracts" class="table table-hover align-middle">
+                    <thead>
+                        <tr><th>Reference</th><th>Property</th><th>Term</th><th class="text-end">Rent / month</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr t-foreach="contracts" t-as="contract">
+                            <td><a t-att-href="'/my/leases/%s' % contract.id"><t t-out="contract.name"/></a></td>
+                            <td><t t-out="contract.property_id.name"/></td>
+                            <td><span t-out="contract.start_date"/> → <span t-out="contract.end_date"/></td>
+                            <td class="text-end"><span t-field="contract.rent_amount" t-options="{'widget': 'monetary', 'display_currency': contract.currency_id}"/></td>
+                            <td><span class="badge text-bg-secondary"><t t-out="dict(contract._fields['state'].selection).get(contract.state)"/></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <t t-call="portal.pager"/>
+                <p class="mt-3"><a href="/my/maintenance">View my maintenance requests</a></p>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_lease_detail" name="Lease Detail">
+        <t t-call="portal.portal_layout">
+            <div class="container prs-portal">
+                <h2 class="mb-1">Lease <t t-out="contract.name"/></h2>
+                <p class="text-muted mb-4">
+                    <t t-out="contract.property_id.name"/> · <span t-out="contract.start_date"/> to <span t-out="contract.end_date"/>
+                </p>
+                <div class="row g-3 mb-4">
+                    <div class="col-md-4">
+                        <div class="card p-3 h-100">
+                            <div class="text-muted small">Rent per month</div>
+                            <div class="fs-5 fw-bold" t-field="contract.rent_amount" t-options="{'widget': 'monetary', 'display_currency': contract.currency_id}"/>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 h-100">
+                            <div class="text-muted small">Security deposit</div>
+                            <div class="fs-5 fw-bold" t-field="contract.deposit_amount" t-options="{'widget': 'monetary', 'display_currency': contract.currency_id}"/>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 h-100">
+                            <div class="text-muted small">Status</div>
+                            <div class="fs-5 fw-bold"><t t-out="dict(contract._fields['state'].selection).get(contract.state)"/></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Rent schedule</h4>
+                <table class="table table-sm mb-4">
+                    <thead><tr><th>Period</th><th>Due date</th><th class="text-end">Amount</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr t-foreach="contract.schedule_ids" t-as="line">
+                            <td><span t-out="line.period_start"/> to <span t-out="line.period_end"/></td>
+                            <td><span t-out="line.due_date"/></td>
+                            <td class="text-end"><span t-field="line.amount" t-options="{'widget': 'monetary', 'display_currency': contract.currency_id}"/></td>
+                            <td><t t-out="dict(line._fields['state'].selection).get(line.state)"/></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Maintenance requests</h4>
+                <p t-if="not maintenance_requests" class="text-muted">No requests for this lease.</p>
+                <ul t-if="maintenance_requests" class="list-unstyled">
+                    <li t-foreach="maintenance_requests" t-as="req" class="mb-1">
+                        <t t-out="req.ref"/> — <t t-out="req.name"/>
+                        <span class="badge text-bg-light ms-2"><t t-out="dict(req._fields['state'].selection).get(req.state)"/></span>
+                    </li>
+                </ul>
+                <a class="btn btn-primary" t-att-href="'/my/leases/%s/maintenance/new' % contract.id">Report a maintenance issue</a>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_maintenance_new" name="New Maintenance Request">
+        <t t-call="portal.portal_layout">
+            <div class="container prs-portal">
+                <h2 class="mb-3">Report a maintenance issue</h2>
+                <p class="text-muted">Property: <t t-out="contract.property_id.name"/></p>
+                <div t-if="error == 'missing'" class="alert alert-danger">Please describe the issue in the subject line.</div>
+                <form method="post" t-att-action="'/my/leases/%s/maintenance/new' % contract.id" class="col-lg-7">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <div class="mb-3">
+                        <label class="form-label" for="name">Subject</label>
+                        <input id="name" type="text" name="name" class="form-control" required="required"
+                               placeholder="e.g. Kitchen tap is leaking"/>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" for="priority">Urgency</label>
+                        <select id="priority" name="priority" class="form-select">
+                            <option value="0">Low</option>
+                            <option value="1" selected="selected">Normal</option>
+                            <option value="2">High</option>
+                            <option value="3">Urgent</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" for="description">Details</label>
+                        <textarea id="description" name="description" rows="5" class="form-control"
+                                  placeholder="Where is the problem and when did it start?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit request</button>
+                </form>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_my_maintenance" name="My Maintenance Requests">
+        <t t-call="portal.portal_layout">
+            <div class="container prs-portal">
+                <h2 class="mb-3">My maintenance requests</h2>
+                <div t-if="not maintenance_requests" class="alert alert-info">You have not raised any requests.</div>
+                <table t-if="maintenance_requests" class="table table-hover align-middle">
+                    <thead><tr><th>Reference</th><th>Subject</th><th>Requested</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr t-foreach="maintenance_requests" t-as="req">
+                            <td><t t-out="req.ref"/></td>
+                            <td><t t-out="req.name"/></td>
+                            <td><span t-out="req.date_request"/></td>
+                            <td><span class="badge text-bg-secondary"><t t-out="dict(req._fields['state'].selection).get(req.state)"/></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <t t-call="portal.pager"/>
+            </div>
+        </t>
+    </template>
+</odoo>

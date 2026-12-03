@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <!-- Owners and tenants -->
+    <record id="demo_owner_1" model="res.partner">
+        <field name="name">Al Noor Real Estate LLC</field>
+        <field name="email">owner@example.com</field>
+    </record>
+    <record id="demo_owner_2" model="res.partner">
+        <field name="name">Harbour Holdings</field>
+        <field name="email">harbour@example.com</field>
+    </record>
+    <record id="demo_tenant_1" model="res.partner">
+        <field name="name">Sara Ahmed</field>
+        <field name="email">sara@example.com</field>
+    </record>
+    <record id="demo_tenant_2" model="res.partner">
+        <field name="name">Omar Khalil</field>
+        <field name="email">omar@example.com</field>
+    </record>
+    <!-- Listing agents (internal users, no login password) -->
+    <record id="demo_agent_1" model="res.users">
+        <field name="name">Sara Al-Qahtani</field>
+        <field name="login">sara.agent@example.com</field>
+        <field name="email">sara.agent@example.com</field>
+        <field name="phone">+966 50 111 2233</field>
+        <field name="group_ids" eval="[(6, 0, [ref('base.group_user'), ref('property_rent_sale.group_property_user')])]"/>
+    </record>
+    <record id="demo_agent_2" model="res.users">
+        <field name="name">Omar Al-Harbi</field>
+        <field name="login">omar.agent@example.com</field>
+        <field name="email">omar.agent@example.com</field>
+        <field name="phone">+966 55 444 7788</field>
+        <field name="group_ids" eval="[(6, 0, [ref('base.group_user'), ref('property_rent_sale.group_property_user')])]"/>
+    </record>
+    <!-- Properties -->
+    <record id="demo_property_1" model="property.property">
+        <field name="name">Palm View Apartment</field>
+        <field name="type_id" ref="property_rent_sale.property_type_apartment"/>
+        <field name="usage">rent</field>
+        <field name="owner_id" ref="demo_owner_1"/>
+        <field name="agent_id" ref="demo_agent_1"/>
+        <field name="street">King Fahd Road</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Al Malqa</field>
+        <field name="bedrooms">2</field>
+        <field name="bathrooms">2</field>
+        <field name="area">110</field>
+        <field name="floor">4</field>
+        <field name="rent_price">4500</field>
+        <field name="deposit_months">2</field>
+        <field name="parking">1</field>
+        <field name="latitude">24.8</field>
+        <field name="longitude">46.63</field>
+        <field name="furnished">semi</field>
+        <field name="is_featured" eval="False"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_parking'), ref('property_rent_sale.property_amenity_gym'), ref('property_rent_sale.property_amenity_security'), ref('property_rent_sale.property_amenity_balcony')])]"/>
+        <field name="description" type="html"><p>Bright two-bedroom apartment with city views, close to schools and the metro.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_1.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_2" model="property.property">
+        <field name="name">Lakeside Villa</field>
+        <field name="type_id" ref="property_rent_sale.property_type_villa"/>
+        <field name="usage">both</field>
+        <field name="owner_id" ref="demo_owner_2"/>
+        <field name="agent_id" ref="demo_agent_2"/>
+        <field name="street">Diplomatic Quarter</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Diplomatic Quarter</field>
+        <field name="bedrooms">5</field>
+        <field name="bathrooms">5</field>
+        <field name="area">520</field>
+        <field name="year_built">2018</field>
+        <field name="rent_price">22000</field>
+        <field name="sale_price">3500000</field>
+        <field name="deposit_months">3</field>
+        <field name="parking">4</field>
+        <field name="latitude">24.688</field>
+        <field name="longitude">46.617</field>
+        <field name="furnished">furnished</field>
+        <field name="is_featured" eval="True"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_pool'), ref('property_rent_sale.property_amenity_garden'), ref('property_rent_sale.property_amenity_furnished'), ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_playground')])]"/>
+        <field name="description" type="html"><p>Spacious family villa with a private pool, landscaped garden and a maid room.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_1.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_3" model="property.property">
+        <field name="name">Central Business Office 12</field>
+        <field name="type_id" ref="property_rent_sale.property_type_office"/>
+        <field name="usage">sale</field>
+        <field name="owner_id" ref="demo_owner_2"/>
+        <field name="agent_id" ref="demo_agent_1"/>
+        <field name="street">Olaya Street</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Al Olaya</field>
+        <field name="area">85</field>
+        <field name="floor">12</field>
+        <field name="sale_price">950000</field>
+        <field name="parking">1</field>
+        <field name="latitude">24.692</field>
+        <field name="longitude">46.685</field>
+        <field name="furnished">unfurnished</field>
+        <field name="is_featured" eval="True"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_elevator'), ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_security')])]"/>
+        <field name="description" type="html"><p>Ready-to-move-in office on a high floor with panoramic views of central Riyadh.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_4.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_4" model="property.property">
+        <field name="name">Sunrise Studio Apartment</field>
+        <field name="type_id" ref="property_rent_sale.property_type_apartment"/>
+        <field name="usage">sale</field>
+        <field name="owner_id" ref="demo_owner_1"/>
+        <field name="agent_id" ref="demo_agent_2"/>
+        <field name="street">Corniche Road</field>
+        <field name="city">Jeddah</field>
+        <field name="district">Al Corniche</field>
+        <field name="bedrooms">1</field>
+        <field name="bathrooms">1</field>
+        <field name="area">55</field>
+        <field name="floor">9</field>
+        <field name="year_built">2023</field>
+        <field name="sale_price">480000</field>
+        <field name="parking">1</field>
+        <field name="latitude">21.5433</field>
+        <field name="longitude">39.1728</field>
+        <field name="furnished">furnished</field>
+        <field name="is_featured" eval="False"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_sea'), ref('property_rent_sale.property_amenity_balcony'), ref('property_rent_sale.property_amenity_elevator'), ref('property_rent_sale.property_amenity_ac')])]"/>
+        <field name="description" type="html"><p>A bright, fully finished studio with sea views on the Corniche. Ideal for a first home or an investment.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_6.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_5" model="property.property">
+        <field name="name">Corporate Floor 5, Tower B</field>
+        <field name="type_id" ref="property_rent_sale.property_type_office"/>
+        <field name="usage">rent</field>
+        <field name="owner_id" ref="demo_owner_2"/>
+        <field name="agent_id" ref="demo_agent_1"/>
+        <field name="street">King Abdullah Financial District</field>
+        <field name="city">Riyadh</field>
+        <field name="district">King Abdullah Financial District</field>
+        <field name="area">300</field>
+        <field name="floor">5</field>
+        <field name="rent_price">15000</field>
+        <field name="deposit_months">2</field>
+        <field name="parking">10</field>
+        <field name="latitude">24.765</field>
+        <field name="longitude">46.64</field>
+        <field name="furnished">unfurnished</field>
+        <field name="is_featured" eval="True"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_parking'), ref('property_rent_sale.property_amenity_elevator'), ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_security')])]"/>
+        <field name="description" type="html"><p>Open-plan office floor in a Grade A tower, with meeting rooms and reserved parking.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_4.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_6" model="property.property">
+        <field name="name">Desert Land Plot 1200 m²</field>
+        <field name="type_id" ref="property_rent_sale.property_type_land"/>
+        <field name="usage">sale</field>
+        <field name="owner_id" ref="demo_owner_2"/>
+        <field name="agent_id" ref="demo_agent_2"/>
+        <field name="street">Northern Ring Road</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Al Nakheel</field>
+        <field name="area">1200</field>
+        <field name="sale_price">260000</field>
+        <field name="latitude">24.76</field>
+        <field name="longitude">46.648</field>
+        <field name="furnished">unfurnished</field>
+        <field name="is_featured" eval="False"/>
+        <field name="description" type="html"><p>Level residential plot with road access on two sides, ready for development.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_5.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_7" model="property.property">
+        <field name="name">Al Munsiyah Family Apartment</field>
+        <field name="type_id" ref="property_rent_sale.property_type_apartment"/>
+        <field name="usage">sale</field>
+        <field name="owner_id" ref="demo_owner_1"/>
+        <field name="agent_id" ref="demo_agent_1"/>
+        <field name="street">Al Munsiyah Street</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Al Munsiyah</field>
+        <field name="bedrooms">3</field>
+        <field name="bathrooms">2</field>
+        <field name="area">180</field>
+        <field name="floor">6</field>
+        <field name="year_built">2021</field>
+        <field name="sale_price">1150000</field>
+        <field name="parking">2</field>
+        <field name="latitude">24.69</field>
+        <field name="longitude">46.79</field>
+        <field name="furnished">semi</field>
+        <field name="is_featured" eval="True"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_parking'), ref('property_rent_sale.property_amenity_elevator'), ref('property_rent_sale.property_amenity_balcony'), ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_playground')])]"/>
+        <field name="description" type="html"><p>Spacious family apartment in East Riyadh with a large balcony, close to schools, parks and the ring road.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_2.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_8" model="property.property">
+        <field name="name">Olaya Modern Duplex</field>
+        <field name="type_id" ref="property_rent_sale.property_type_apartment"/>
+        <field name="usage">rent</field>
+        <field name="owner_id" ref="demo_owner_1"/>
+        <field name="agent_id" ref="demo_agent_2"/>
+        <field name="street">Tahlia Street</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Al Olaya</field>
+        <field name="bedrooms">4</field>
+        <field name="bathrooms">3</field>
+        <field name="area">260</field>
+        <field name="floor">2</field>
+        <field name="rent_price">9500</field>
+        <field name="deposit_months">2</field>
+        <field name="parking">2</field>
+        <field name="latitude">24.695</field>
+        <field name="longitude">46.682</field>
+        <field name="furnished">semi</field>
+        <field name="is_featured" eval="False"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_parking'), ref('property_rent_sale.property_amenity_garden'), ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_maid')])]"/>
+        <field name="description" type="html"><p>Modern two-level duplex with a private garden and maid room, in the heart of Olaya.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_1.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_9" model="property.property">
+        <field name="name">Jeddah Waterfront Villa</field>
+        <field name="type_id" ref="property_rent_sale.property_type_villa"/>
+        <field name="usage">sale</field>
+        <field name="owner_id" ref="demo_owner_2"/>
+        <field name="agent_id" ref="demo_agent_2"/>
+        <field name="street">Al Shati Waterfront</field>
+        <field name="city">Jeddah</field>
+        <field name="district">Al Shati</field>
+        <field name="bedrooms">6</field>
+        <field name="bathrooms">6</field>
+        <field name="area">600</field>
+        <field name="year_built">2020</field>
+        <field name="sale_price">4200000</field>
+        <field name="parking">3</field>
+        <field name="latitude">21.56</field>
+        <field name="longitude">39.1</field>
+        <field name="furnished">unfurnished</field>
+        <field name="is_featured" eval="True"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_pool'), ref('property_rent_sale.property_amenity_sea'), ref('property_rent_sale.property_amenity_garden'), ref('property_rent_sale.property_amenity_security'), ref('property_rent_sale.property_amenity_ac')])]"/>
+        <field name="description" type="html"><p>Luxury waterfront villa with a private pool, sea views and direct beach access.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_3.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <record id="demo_property_10" model="property.property">
+        <field name="name">Hittin Studio</field>
+        <field name="type_id" ref="property_rent_sale.property_type_apartment"/>
+        <field name="usage">rent</field>
+        <field name="owner_id" ref="demo_owner_1"/>
+        <field name="agent_id" ref="demo_agent_1"/>
+        <field name="street">Hittin Street</field>
+        <field name="city">Riyadh</field>
+        <field name="district">Hittin</field>
+        <field name="bedrooms">1</field>
+        <field name="bathrooms">1</field>
+        <field name="area">45</field>
+        <field name="floor">3</field>
+        <field name="rent_price">2200</field>
+        <field name="deposit_months">1</field>
+        <field name="latitude">24.756</field>
+        <field name="longitude">46.58</field>
+        <field name="furnished">furnished</field>
+        <field name="is_featured" eval="False"/>
+        <field name="amenity_ids" eval="[(6, 0, [ref('property_rent_sale.property_amenity_ac'), ref('property_rent_sale.property_amenity_elevator')])]"/>
+        <field name="description" type="html"><p>Compact, fully furnished studio ideal for a single professional, close to business centres.</p></field>
+        <field name="image_1920" type="base64" file="property_rent_sale/static/demo/prop_6.jpg"/>
+        <field name="is_published">True</field>
+    </record>
+    <!-- Gallery photos -->
+    <record id="demo_property_1_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_1"/>
+        <field name="name">Palm View Apartment - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_2.jpg"/>
+    </record>
+    <record id="demo_property_2_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_2"/>
+        <field name="name">Lakeside Villa - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_3.jpg"/>
+    </record>
+    <record id="demo_property_3_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_3"/>
+        <field name="name">Central Business Office 12 - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_3.jpg"/>
+    </record>
+    <record id="demo_property_4_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_4"/>
+        <field name="name">Sunrise Studio Apartment - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_2.jpg"/>
+    </record>
+    <record id="demo_property_5_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_5"/>
+        <field name="name">Corporate Floor 5, Tower B - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_6.jpg"/>
+    </record>
+    <record id="demo_property_7_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_7"/>
+        <field name="name">Al Munsiyah Family Apartment - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_6.jpg"/>
+    </record>
+    <record id="demo_property_8_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_8"/>
+        <field name="name">Olaya Modern Duplex - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_6.jpg"/>
+    </record>
+    <record id="demo_property_9_photo_1" model="property.image">
+        <field name="property_id" ref="demo_property_9"/>
+        <field name="name">Jeddah Waterfront Villa - photo 2</field>
+        <field name="sequence">10</field>
+        <field name="image" type="base64" file="property_rent_sale/static/demo/prop_1.jpg"/>
+    </record>
+    <!-- Lease: one running contract so the property history shows a rented unit -->
+    <record id="demo_contract_1" model="property.contract">
+        <field name="property_id" ref="demo_property_1"/>
+        <field name="tenant_id" ref="demo_tenant_1"/>
+        <field name="start_date" eval="(DateTime.today().replace(day=1) - relativedelta(months=2)).strftime('%Y-%m-%d')"/>
+        <field name="end_date" eval="((DateTime.today().replace(day=1) + relativedelta(months=10)) - relativedelta(days=1)).strftime('%Y-%m-%d')"/>
+        <field name="rent_amount">4500</field>
+        <field name="payment_frequency">monthly</field>
+        <field name="commission_percent">2.5</field>
+    </record>
+    <function model="property.contract" name="action_start" eval="[ref('demo_contract_1')]"/>
+</odoo>

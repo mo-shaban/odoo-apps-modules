@@ -1,0 +1,840 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <!-- ================= ICONS (inline SVG) ================= -->
+    <template id="prs_icon" name="Property icon">
+        <svg class="prs-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <t t-if="icon == 'search'"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></t>
+            <t t-if="icon == 'apartment'"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 9h5a1 1 0 0 1 1 1v11M2 21h20M8 8h2M8 12h2M8 16h2"/></t>
+            <t t-if="icon == 'location_on'"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></t>
+            <t t-if="icon == 'bed'"><path d="M3 18V6M21 18v-5a3 3 0 0 0-3-3H10v6M3 13h18"/></t>
+            <t t-if="icon == 'bathtub'"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/></t>
+            <t t-if="icon == 'square_foot'"><path d="M4 4h6M4 4v6M20 20h-6M20 20v-6M4 4l16 16"/></t>
+            <t t-if="icon in ('calendar_today', 'event')"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></t>
+            <t t-if="icon == 'event_available'"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M9 15l2 2 4-4"/></t>
+            <t t-if="icon == 'home'"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></t>
+            <t t-if="icon == 'domain'"><path d="M4 21V7l8-4 8 4v14M9 21v-4h6v4M8 11h.01M12 11h.01M16 11h.01M8 15h.01M16 15h.01"/></t>
+            <t t-if="icon == 'check_circle'"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></t>
+            <t t-if="icon == 'check'"><path d="M5 12l5 5L20 7"/></t>
+            <t t-if="icon == 'key'"><circle cx="8" cy="15" r="4"/><path d="M10.85 12.15L19 4M18 5l3 3M15 8l3 3"/></t>
+            <t t-if="icon == 'shopping_bag'"><path d="M6 7h12l1 13H5zM9 7V5a3 3 0 0 1 6 0v2"/></t>
+            <t t-if="icon == 'heart'"><path d="M12 21s-7.5-4.6-9.5-9.2A5 5 0 0 1 12 6.5a5 5 0 0 1 9.5 5.3C19.5 16.4 12 21 12 21z"/></t>
+            <t t-if="icon == 'car'"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3h-3v-2H6v2H3zM7 13h.01M17 13h.01"/></t>
+            <t t-if="icon == 'sofa'"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3zM6 18v2M18 18v2"/></t>
+            <t t-if="icon == 'layers'"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></t>
+            <t t-if="icon == 'map'"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></t>
+            <t t-if="icon == 'shield'"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></t>
+            <t t-if="icon == 'phone'"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></t>
+            <t t-if="icon == 'mail'"><path d="M4 4h16v16H4zM22 6l-10 7L2 6"/></t>
+            <t t-if="icon == 'user'"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></t>
+            <t t-if="icon == 'grid'"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></t>
+            <t t-if="icon == 'list'"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></t>
+            <t t-if="icon == 'arrow'"><path d="M5 12h14M12 5l7 7-7 7"/></t>
+            <t t-if="icon == 'calculator'"><path d="M4 3h16v18H4zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></t>
+            <t t-if="icon == 'wave'"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></t>
+            <t t-if="icon == 'star'"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.3 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></t>
+            <t t-if="icon == 'tag'"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 12V3h9l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></t>
+            <t t-if="icon == 'share'"><path d="M4 12v8h16v-8M12 3v12M8 7l4-4 4 4"/></t>
+            <t t-if="icon == 'send'"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></t>
+            <t t-if="icon == 'wrench'"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></t>
+            <t t-if="icon == 'filter'"><path d="M3 5h18l-7 9v6l-4-2v-4z"/></t>
+        </svg>
+    </template>
+
+    <!-- ================= SEARCH BAR (shared by home and listing) ================= -->
+    <template id="prs_search_bar" name="Property search bar">
+        <form method="get" action="/properties" class="prs-search">
+            <div class="prs-seg" role="radiogroup" aria-label="Purpose">
+                <input type="radio" id="seg_any" name="usage" value="" t-att-checked="not filters.get('usage')"/>
+                <label for="seg_any">Rent or buy</label>
+                <input type="radio" id="seg_rent" name="usage" value="rent" t-att-checked="filters.get('usage') == 'rent'"/>
+                <label for="seg_rent">Rent</label>
+                <input type="radio" id="seg_sale" name="usage" value="sale" t-att-checked="filters.get('usage') == 'sale'"/>
+                <label for="seg_sale">Buy</label>
+            </div>
+            <div class="prs-search-row">
+                <div class="prs-field prs-field-wide">
+                    <t t-set="icon" t-value="'location_on'"/><t t-call="property_rent_sale.prs_icon"/>
+                    <input type="text" name="q" list="prs-district-list" placeholder="Area, district, city or street"
+                           t-att-value="filters.get('q', '')" aria-label="Location"/>
+                    <datalist id="prs-district-list">
+                        <t t-foreach="districts or []" t-as="d"><option t-att-value="d"/></t>
+                    </datalist>
+                </div>
+                <div class="prs-field">
+                    <select name="type_id" aria-label="Property type">
+                        <option value="">All types</option>
+                        <t t-foreach="property_types or []" t-as="ptype">
+                            <option t-att-value="ptype.id" t-att-selected="filters.get('type_id') == str(ptype.id)"><t t-out="ptype.name"/></option>
+                        </t>
+                    </select>
+                </div>
+                <div class="prs-field">
+                    <select name="bedrooms" aria-label="Bedrooms">
+                        <option value="">Beds</option>
+                        <option value="1" t-att-selected="filters.get('bedrooms') == '1'">1+</option>
+                        <option value="2" t-att-selected="filters.get('bedrooms') == '2'">2+</option>
+                        <option value="3" t-att-selected="filters.get('bedrooms') == '3'">3+</option>
+                        <option value="4" t-att-selected="filters.get('bedrooms') == '4'">4+</option>
+                        <option value="5" t-att-selected="filters.get('bedrooms') == '5'">5+</option>
+                    </select>
+                </div>
+                <button type="submit" class="prs-search-btn">
+                    <t t-set="icon" t-value="'search'"/><t t-call="property_rent_sale.prs_icon"/>
+                    <span>Search</span>
+                </button>
+            </div>
+        </form>
+    </template>
+
+    <!-- ================= PROPERTY CARD (shared) ================= -->
+    <template id="property_card" name="Property card">
+        <article t-attf-class="prs-card #{card_class or ''}">
+            <div class="prs-media">
+                <a t-att-href="prop.website_url" tabindex="-1">
+                    <img t-if="prop.image_1920" loading="lazy" t-att-src="'/web/image/property.property/%s/image_1920' % prop.id" t-att-alt="prop.name"/>
+                    <div t-else="" t-attf-class="prs-placeholder prs-placeholder-#{prop.usage}">
+                        <t t-set="icon" t-value="'apartment'"/><t t-call="property_rent_sale.prs_icon"/>
+                    </div>
+                </a>
+                <t t-if="prop.usage == 'rent'"><span class="prs-badge prs-badge-rent">For rent</span></t>
+                <t t-elif="prop.usage == 'sale'"><span class="prs-badge prs-badge-sale">For sale</span></t>
+                <t t-else=""><span class="prs-badge prs-badge-both">Rent or sale</span></t>
+                <button type="button" class="prs-fav" t-att-data-fav-id="prop.id" aria-label="Save to favourites" title="Save">
+                    <t t-set="icon" t-value="'heart'"/><t t-call="property_rent_sale.prs_icon"/>
+                </button>
+            </div>
+            <div class="prs-body">
+                <div class="prs-type"><t t-out="prop.type_id.name"/></div>
+                <h3 class="prs-title"><a t-att-href="prop.website_url"><t t-out="prop.name"/></a></h3>
+                <div class="prs-location">
+                    <t t-set="icon" t-value="'location_on'"/><t t-call="property_rent_sale.prs_icon"/>
+                    <t t-out="prop.district or prop.city"/><t t-if="prop.district and prop.city">, </t><t t-if="prop.district"><t t-out="prop.city"/></t>
+                </div>
+                <div class="prs-specs">
+                    <span t-if="prop.bedrooms">
+                        <t t-set="icon" t-value="'bed'"/><t t-call="property_rent_sale.prs_icon"/><t t-out="prop.bedrooms"/>
+                    </span>
+                    <span t-if="prop.bathrooms">
+                        <t t-set="icon" t-value="'bathtub'"/><t t-call="property_rent_sale.prs_icon"/><t t-out="prop.bathrooms"/>
+                    </span>
+                    <span t-if="prop.area">
+                        <t t-set="icon" t-value="'square_foot'"/><t t-call="property_rent_sale.prs_icon"/><t t-out="prop.area"/> m²
+                    </span>
+                </div>
+                <div class="prs-price">
+                    <t t-if="prop.usage in ('rent', 'both') and prop.rent_price">
+                        <span class="amount"><span t-field="prop.rent_price" t-options="{'widget': 'monetary', 'display_currency': prop.currency_id}"/></span>
+                        <span class="period">/ month</span>
+                    </t>
+                    <t t-if="prop.usage in ('sale', 'both') and prop.sale_price">
+                        <span t-if="prop.usage == 'sale'" class="amount"><span t-field="prop.sale_price" t-options="{'widget': 'monetary', 'display_currency': prop.currency_id}"/></span>
+                        <span t-else="" class="sale-line">Buy for <span t-field="prop.sale_price" t-options="{'widget': 'monetary', 'display_currency': prop.currency_id}"/></span>
+                    </t>
+                </div>
+                <div class="prs-card-foot">
+                    <span class="prs-listed"><t t-out="prop.listed_date and prop.listed_date.strftime('%d %b %Y') or ''"/></span>
+                    <a class="prs-link" t-att-href="prop.website_url">View details
+                        <t t-set="icon" t-value="'arrow'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <!-- ================= HOME PAGE ================= -->
+    <template id="home_page" name="Property Home">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure prs-page prs-home">
+                <section class="prs-home-hero" t-attf-style="background-image: linear-gradient(180deg, rgba(250,250,248,.94) 0%, rgba(247,245,240,.9) 100%), url('/property_rent_sale/static/demo/hero.jpg');">
+                    <div class="container">
+                        <p class="prs-hello"><t t-if="user_name">Welcome back,</t><t t-else="">Welcome to</t> <t t-out="user_name or company_name"/></p>
+                        <span class="prs-eyebrow">Property management and real estate</span>
+                        <h1>Exceptional Properties. Smarter Management.</h1>
+                        <p class="lead">We help owners, landlords, tenants and investors rent, buy and manage property with verified listings, clear contracts and responsive support.</p>
+                        <div class="prs-hero-cta">
+                            <a class="prs-btn prs-btn-sale" href="/properties">Explore Properties
+                                <t t-set="icon" t-value="'arrow'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                            <a class="prs-btn prs-btn-outline-light" href="/p/contact">Contact Our Team</a>
+                        </div>
+                        <t t-set="filters" t-value="{}"/>
+                        <t t-call="property_rent_sale.prs_search_bar"/>
+                        <div class="prs-hero-stats">
+                            <span><strong><t t-out="counts['all']"/></strong> listings</span>
+                            <span><strong><t t-out="counts['rent']"/></strong> for rent</span>
+                            <span><strong><t t-out="counts['sale']"/></strong> for sale</span>
+                            <span><strong><t t-out="counts['areas']"/></strong> areas</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block">
+                    <div class="prs-section-head">
+                        <div>
+                            <h2>Browse by property type</h2>
+                            <p>Pick a category and see what is available now.</p>
+                        </div>
+                    </div>
+                    <div class="prs-categories">
+                        <t t-foreach="types" t-as="item">
+                            <a class="prs-category" t-att-href="'/properties?type_id=%s' % item['record'].id">
+                                <span class="prs-category-icon"><t t-set="icon" t-value="'domain'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                <strong><t t-out="item['record'].name"/></strong>
+                                <span class="prs-muted"><t t-if="item['count'] == 1">1 listing</t><t t-else=""><t t-out="item['count']"/> listings</t></span>
+                            </a>
+                        </t>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block" id="services">
+                    <div class="prs-section-head">
+                        <div>
+                            <span class="prs-eyebrow">What we do</span>
+                            <h2>Our services</h2>
+                            <p>Everything an owner, landlord or tenant needs, in one place.</p>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="prs-service">
+                                <span class="prs-why-icon"><t t-set="icon" t-value="'key'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                <h3>Rental management</h3>
+                                <p>Lease contracts, rent schedules, automatic invoices and renewal reminders.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="prs-service">
+                                <span class="prs-why-icon"><t t-set="icon" t-value="'shopping_bag'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                <h3>Property sales</h3>
+                                <p>Reservations, down payments, balance invoicing and commission tracking.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="prs-service">
+                                <span class="prs-why-icon"><t t-set="icon" t-value="'wrench'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                <h3>Maintenance requests</h3>
+                                <p>Tenants report issues online. Requests are assigned to vendors and tracked to completion.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="prs-service">
+                                <span class="prs-why-icon"><t t-set="icon" t-value="'home'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                <h3>List your property</h3>
+                                <p>Share your property with photos, pricing and a dedicated agent who manages enquiries.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block">
+                    <div class="prs-section-head">
+                        <div>
+                            <h2>Featured properties</h2>
+                            <p>Hand-picked listings from our agents.</p>
+                        </div>
+                        <a class="prs-link" href="/properties">View all listings
+                            <t t-set="icon" t-value="'arrow'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                    </div>
+                    <div class="row g-4">
+                        <t t-foreach="featured" t-as="prop">
+                            <div class="col-md-6 col-xl-4">
+                                <t t-set="card_class" t-value="''"/>
+                                <t t-call="property_rent_sale.property_card"/>
+                            </div>
+                        </t>
+                    </div>
+                    <div t-if="not featured" class="prs-empty">No listings yet. Check back soon.</div>
+                </section>
+
+                <section class="prs-band">
+                    <div class="container">
+                        <div class="prs-section-head">
+                            <div>
+                                <h2>Popular areas</h2>
+                                <p>Explore neighbourhoods with the most listings.</p>
+                            </div>
+                        </div>
+                        <div class="prs-areas">
+                            <t t-foreach="areas" t-as="area">
+                                <a class="prs-area" t-att-href="'/properties?district=%s' % area['name']">
+                                    <img t-if="area['prop'].image_1920" loading="lazy" t-att-src="'/web/image/property.property/%s/image_1920' % area['prop'].id" t-att-alt="area['name']"/>
+                                    <div class="prs-area-shade"></div>
+                                    <div class="prs-area-text">
+                                        <strong><t t-out="area['name']"/></strong>
+                                        <span><t t-out="area['count']"/> properties</span>
+                                    </div>
+                                </a>
+                            </t>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block">
+                    <div class="prs-section-head">
+                        <div>
+                            <h2>Latest listings</h2>
+                            <p>Just added to the market.</p>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <t t-foreach="latest[:4]" t-as="prop">
+                            <div class="col-md-6 col-xl-3">
+                                <t t-set="card_class" t-value="''"/>
+                                <t t-call="property_rent_sale.property_card"/>
+                            </div>
+                        </t>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block">
+                    <div class="prs-why">
+                        <div class="prs-why-item">
+                            <span class="prs-why-icon"><t t-set="icon" t-value="'shield'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                            <h4>Verified listings</h4>
+                            <p>Every property is reviewed before it goes live, with real photos and accurate details.</p>
+                        </div>
+                        <div class="prs-why-item">
+                            <span class="prs-why-icon"><t t-set="icon" t-value="'map'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                            <h4>See it on the map</h4>
+                            <p>Check the exact location, nearby areas and the neighbourhood before you visit.</p>
+                        </div>
+                        <div class="prs-why-item">
+                            <span class="prs-why-icon"><t t-set="icon" t-value="'calculator'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                            <h4>Plan your purchase</h4>
+                            <p>Use the mortgage calculator, save favourites and book viewings in a few clicks.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="container prs-section-block" t-if="agents">
+                    <div class="prs-section-head">
+                        <div>
+                            <h2>Meet our agents</h2>
+                            <p>Local experts who can answer your questions.</p>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <t t-foreach="agents" t-as="agent">
+                            <div class="col-md-4">
+                                <div class="prs-agent">
+                                    <div class="prs-avatar"><t t-out="agent['name'][:1]"/></div>
+                                    <div>
+                                        <h4><t t-out="agent['name']"/></h4>
+                                        <div class="prs-muted"><t t-out="agent['count']"/> active listings</div>
+                                        <div class="prs-agent-links">
+                                            <a t-if="agent['phone']" t-att-href="'tel:%s' % agent['phone']">
+                                                <t t-set="icon" t-value="'phone'"/><t t-call="property_rent_sale.prs_icon"/> Call</a>
+                                            <a t-if="agent['email']" t-att-href="'mailto:%s' % agent['email']">
+                                                <t t-set="icon" t-value="'mail'"/><t t-call="property_rent_sale.prs_icon"/> Email</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </div>
+                </section>
+
+                <section class="container pb-5">
+                    <div class="prs-cta">
+                        <div>
+                            <h2>Own a property? List it with us.</h2>
+                            <p>Reach thousands of qualified renters and buyers. Tell us about your property and we will get in touch.</p>
+                        </div>
+                        <a class="prs-btn prs-btn-light" href="/list-your-property">List your property
+                            <t t-set="icon" t-value="'arrow'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= LISTING PAGE ================= -->
+    <template id="properties_page" name="Properties">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure prs-page">
+                <section class="container prs-listing-head">
+                    <nav class="prs-crumbs" aria-label="Breadcrumb">
+                        <a href="/property-home">Home</a>
+                        <span>/</span>
+                        <t t-if="filters.get('usage') == 'sale'"><a href="/properties?usage=sale">For sale</a></t>
+                        <t t-elif="filters.get('usage') == 'rent'"><a href="/properties?usage=rent">For rent</a></t>
+                        <t t-else=""><span>Properties</span></t>
+                    </nav>
+                    <h1>
+                        <t t-if="filters.get('usage') == 'sale'">Properties for sale</t>
+                        <t t-elif="filters.get('usage') == 'rent'">Properties for rent</t>
+                        <t t-else="">All properties</t>
+                    </h1>
+                    <div class="prs-tabs prs-tabs-light" role="tablist">
+                        <a t-att-class="'prs-tab' + ('' if filters.get('usage') else ' active')" href="/properties">
+                            All <span class="prs-count" t-out="counts['all']"/></a>
+                        <a t-att-class="'prs-tab' + (' active' if filters.get('usage') == 'rent' else '')" href="/properties?usage=rent">
+                            For rent <span class="prs-count" t-out="counts['rent']"/></a>
+                        <a t-att-class="'prs-tab' + (' active' if filters.get('usage') == 'sale' else '')" href="/properties?usage=sale">
+                            For sale <span class="prs-count" t-out="counts['sale']"/></a>
+                    </div>
+                </section>
+
+                <section class="container prs-listing-wrap">
+                    <form method="get" action="/properties" class="prs-listing-form" id="prs-listing-form">
+                        <input type="hidden" name="usage" t-att-value="filters.get('usage', '')"/>
+
+                        <div class="prs-filterbar">
+                            <div class="prs-fb-field prs-fb-wide">
+                                <label for="f_q">Location or keyword</label>
+                                <input id="f_q" type="text" name="q" t-att-value="filters.get('q', '')"
+                                       placeholder="Area, city or street" list="prs-district-list2"/>
+                                <datalist id="prs-district-list2">
+                                    <t t-foreach="districts" t-as="d"><option t-att-value="d"/></t>
+                                </datalist>
+                            </div>
+                            <div class="prs-fb-field">
+                                <label for="f_type">Type</label>
+                                <select id="f_type" name="type_id">
+                                    <option value="">All types</option>
+                                    <t t-foreach="property_types" t-as="ptype">
+                                        <option t-att-value="ptype.id" t-att-selected="filters.get('type_id') == str(ptype.id)"><t t-out="ptype.name"/></option>
+                                    </t>
+                                </select>
+                            </div>
+                            <div class="prs-fb-field">
+                                <label for="f_min">Min price</label>
+                                <input id="f_min" type="number" min="0" step="any" name="min_price" t-att-value="filters.get('min_price', '')"/>
+                            </div>
+                            <div class="prs-fb-field">
+                                <label for="f_max">Max price</label>
+                                <input id="f_max" type="number" min="0" step="any" name="max_price" t-att-value="filters.get('max_price', '')"/>
+                            </div>
+                            <div class="prs-fb-field">
+                                <label for="f_beds">Bedrooms</label>
+                                <select id="f_beds" name="bedrooms">
+                                    <option value="">Any</option>
+                                    <option value="1" t-att-selected="filters.get('bedrooms') == '1'">1+</option>
+                                    <option value="2" t-att-selected="filters.get('bedrooms') == '2'">2+</option>
+                                    <option value="3" t-att-selected="filters.get('bedrooms') == '3'">3+</option>
+                                    <option value="4" t-att-selected="filters.get('bedrooms') == '4'">4+</option>
+                                    <option value="5" t-att-selected="filters.get('bedrooms') == '5'">5+</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="prs-search-btn">
+                                <t t-set="icon" t-value="'search'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <span>Search</span>
+                            </button>
+                        </div>
+
+                        <details class="prs-moref" t-att-open="'open' if (filters.get('district') or filters.get('bathrooms') or filters.get('area_min') or filters.get('area_max') or filters.get('furnished') or filters.get('parking') or selected_amenities) else None">
+                            <summary>More filters</summary>
+                            <div class="prs-moref-grid">
+                                <div class="prs-fb-field">
+                                    <label for="f_district">Area / district</label>
+                                    <select id="f_district" name="district">
+                                        <option value="">All areas</option>
+                                        <t t-foreach="districts" t-as="d">
+                                            <option t-att-value="d" t-att-selected="filters.get('district') == d"><t t-out="d"/></option>
+                                        </t>
+                                    </select>
+                                </div>
+                                <div class="prs-fb-field">
+                                    <label for="f_bath">Bathrooms</label>
+                                    <select id="f_bath" name="bathrooms">
+                                        <option value="">Any</option>
+                                        <option value="1" t-att-selected="filters.get('bathrooms') == '1'">1+</option>
+                                        <option value="2" t-att-selected="filters.get('bathrooms') == '2'">2+</option>
+                                        <option value="3" t-att-selected="filters.get('bathrooms') == '3'">3+</option>
+                                        <option value="4" t-att-selected="filters.get('bathrooms') == '4'">4+</option>
+                                    </select>
+                                </div>
+                                <div class="prs-fb-field">
+                                    <label for="f_amin">Area from (m²)</label>
+                                    <input id="f_amin" type="number" min="0" step="any" name="area_min" t-att-value="filters.get('area_min', '')"/>
+                                </div>
+                                <div class="prs-fb-field">
+                                    <label for="f_amax">Area to (m²)</label>
+                                    <input id="f_amax" type="number" min="0" step="any" name="area_max" t-att-value="filters.get('area_max', '')"/>
+                                </div>
+                                <div class="prs-fb-field">
+                                    <label for="f_furn">Furnishing</label>
+                                    <select id="f_furn" name="furnished">
+                                        <option value="">Any</option>
+                                        <option value="furnished" t-att-selected="filters.get('furnished') == 'furnished'">Furnished</option>
+                                        <option value="semi" t-att-selected="filters.get('furnished') == 'semi'">Semi-furnished</option>
+                                        <option value="unfurnished" t-att-selected="filters.get('furnished') == 'unfurnished'">Unfurnished</option>
+                                    </select>
+                                </div>
+                                <div class="prs-fb-field">
+                                    <label for="f_park">Parking</label>
+                                    <select id="f_park" name="parking">
+                                        <option value="">Any</option>
+                                        <option value="1" t-att-selected="filters.get('parking') == '1'">1+</option>
+                                        <option value="2" t-att-selected="filters.get('parking') == '2'">2+</option>
+                                        <option value="4" t-att-selected="filters.get('parking') == '4'">4+</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="prs-checks prs-checks-row">
+                                <t t-foreach="amenities" t-as="am">
+                                    <label class="prs-check">
+                                        <input type="checkbox" name="amenity" t-att-value="am.id" t-att-checked="am.id in selected_amenities"/>
+                                        <span><t t-out="am.name"/></span>
+                                    </label>
+                                </t>
+                            </div>
+                            <div class="prs-moref-foot">
+                                <a class="prs-link" href="/properties">Reset all filters</a>
+                            </div>
+                        </details>
+
+                        <div class="prs-results-bar">
+                            <div class="prs-results-count"><strong><t t-out="total"/></strong> results</div>
+                            <div class="prs-results-tools">
+                                <select name="sort" class="form-select prs-sort" data-autosubmit="1" aria-label="Sort by">
+                                    <option value="">Newest first</option>
+                                    <option value="oldest" t-att-selected="filters.get('sort') == 'oldest'">Oldest first</option>
+                                    <option value="price_asc" t-att-selected="filters.get('sort') == 'price_asc'">Price: low to high</option>
+                                    <option value="price_desc" t-att-selected="filters.get('sort') == 'price_desc'">Price: high to low</option>
+                                    <option value="area_desc" t-att-selected="filters.get('sort') == 'area_desc'">Largest area</option>
+                                    <option value="area_asc" t-att-selected="filters.get('sort') == 'area_asc'">Smallest area</option>
+                                </select>
+                                <div class="prs-viewtoggle">
+                                    <button type="submit" name="view" value="list" t-att-class="'prs-vt' + (' active' if view == 'list' else '')" aria-label="List view">
+                                        <t t-set="icon" t-value="'list'"/><t t-call="property_rent_sale.prs_icon"/></button>
+                                    <button type="submit" name="view" value="grid" t-att-class="'prs-vt' + (' active' if view == 'grid' else '')" aria-label="Grid view">
+                                        <t t-set="icon" t-value="'grid'"/><t t-call="property_rent_sale.prs_icon"/></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <details t-if="map_url" class="prs-map-toggle">
+                            <summary>Show on map</summary>
+                            <div class="prs-map">
+                                <iframe t-att-src="map_url" t-att-title="map_title" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </details>
+
+                        <div t-if="not properties" class="prs-empty">
+                            <t t-set="icon" t-value="'search'"/><t t-call="property_rent_sale.prs_icon"/>
+                            <h4>No properties match your search</h4>
+                            <p>Try a wider price range or remove a filter.</p>
+                            <a class="prs-btn prs-btn-outline" href="/properties">Show all properties</a>
+                        </div>
+
+                        <div t-attf-class="row g-4 #{'prs-list' if view == 'list' else ''}">
+                            <t t-foreach="properties" t-as="prop">
+                                <div t-attf-class="#{'col-12' if view == 'list' else 'col-md-6 col-xl-4'}">
+                                    <t t-set="card_class" t-value="'prs-card-row' if view == 'list' else ''"/>
+                                    <t t-call="property_rent_sale.property_card"/>
+                                </div>
+                            </t>
+                        </div>
+
+                        <div class="mt-4" t-if="pager and pager['page_count'] > 1">
+                            <t t-call="portal.pager"/>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= PROPERTY DETAIL ================= -->
+    <template id="property_detail_page" name="Property Detail">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure prs-page">
+                <section class="container pb-5">
+                    <nav class="prs-crumbs">
+                        <a href="/property-home">Home</a>
+                        <span>/</span>
+                        <a href="/properties">Properties</a>
+                        <t t-if="property.usage == 'rent'"><span>/</span><a href="/properties?usage=rent">For rent</a></t>
+                        <t t-elif="property.usage == 'sale'"><span>/</span><a href="/properties?usage=sale">For sale</a></t>
+                        <span>/</span>
+                        <span><t t-out="property.name"/></span>
+                    </nav>
+
+                    <div t-if="inquiry_sent" class="prs-notice prs-notice-ok">
+                        <t t-set="icon" t-value="'check_circle'"/><t t-call="property_rent_sale.prs_icon"/>
+                        Thank you. Our team will contact you shortly about this property.
+                    </div>
+                    <div t-if="inquiry_error == 'missing'" class="prs-notice prs-notice-err">
+                        Please enter your name and a valid email address.
+                    </div>
+
+                    <div class="prs-titlebar">
+                        <div>
+                            <div class="prs-type"><t t-out="property.type_id.name"/> · Ref <t t-out="property.ref"/></div>
+                            <h1 class="prs-detail-title"><t t-out="property.name"/></h1>
+                            <div class="prs-location">
+                                <t t-set="icon" t-value="'location_on'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <t t-out="property.district"/><t t-if="property.district and property.city">, </t><t t-out="property.city"/>
+                                <t t-if="property.street">· <t t-out="property.street"/></t>
+                            </div>
+                        </div>
+                        <div class="prs-title-actions">
+                            <button type="button" class="prs-icon-btn prs-fav-detail" t-att-data-fav-id="property.id" aria-label="Save to favourites">
+                                <t t-set="icon" t-value="'heart'"/><t t-call="property_rent_sale.prs_icon"/> <span>Save</span></button>
+                            <button type="button" class="prs-icon-btn" id="prs-share" aria-label="Copy link">
+                                <t t-set="icon" t-value="'share'"/><t t-call="property_rent_sale.prs_icon"/> <span>Share</span></button>
+                        </div>
+                    </div>
+
+                    <div class="prs-gallery-wrap">
+                        <div class="prs-gallery">
+                            <img id="prs-main-photo" t-if="property.image_1920" t-att-src="'/web/image/property.property/%s/image_1920' % property.id" t-att-alt="property.name"/>
+                            <div t-else="" t-attf-class="prs-placeholder prs-placeholder-#{property.usage}">
+                                <t t-set="icon" t-value="'apartment'"/><t t-call="property_rent_sale.prs_icon"/>
+                            </div>
+                            <t t-if="property.usage == 'rent'"><span class="prs-badge prs-badge-rent">For rent</span></t>
+                            <t t-elif="property.usage == 'sale'"><span class="prs-badge prs-badge-sale">For sale</span></t>
+                            <t t-else=""><span class="prs-badge prs-badge-both">Rent or sale</span></t>
+                        </div>
+                        <div class="prs-thumbs" t-if="photos">
+                            <button type="button" class="prs-thumb active" t-if="property.image_1920"
+                                    t-att-data-src="'/web/image/property.property/%s/image_1920' % property.id">
+                                <img loading="lazy" t-att-src="'/web/image/property.property/%s/image_1920' % property.id" alt=""/></button>
+                            <t t-foreach="photos" t-as="photo">
+                                <button type="button" class="prs-thumb"
+                                        t-att-data-src="'/web/image/property.image/%s/image' % photo.id">
+                                    <img loading="lazy" t-att-src="'/web/image/property.image/%s/image' % photo.id" t-att-alt="photo.name or property.name"/></button>
+                            </t>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mt-1">
+                        <div class="col-lg-8">
+                            <div class="prs-facts">
+                                <div class="prs-fact" t-if="property.bedrooms"><t t-set="icon" t-value="'bed'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.bedrooms"/></strong><span>Bedrooms</span></div></div>
+                                <div class="prs-fact" t-if="property.bathrooms"><t t-set="icon" t-value="'bathtub'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.bathrooms"/></strong><span>Bathrooms</span></div></div>
+                                <div class="prs-fact" t-if="property.area"><t t-set="icon" t-value="'square_foot'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.area"/> m²</strong><span>Area</span></div></div>
+                                <div class="prs-fact" t-if="property.parking"><t t-set="icon" t-value="'car'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.parking"/></strong><span>Parking</span></div></div>
+                                <div class="prs-fact" t-if="property.floor"><t t-set="icon" t-value="'layers'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.floor"/></strong><span>Floor</span></div></div>
+                                <div class="prs-fact"><t t-set="icon" t-value="'sofa'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="dict(property._fields['furnished'].selection).get(property.furnished)"/></strong><span>Furnishing</span></div></div>
+                                <div class="prs-fact" t-if="property.year_built"><t t-set="icon" t-value="'event'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="property.year_built"/></strong><span>Year built</span></div></div>
+                                <div class="prs-fact" t-if="price_per_m2"><t t-set="icon" t-value="'tag'"/><t t-call="property_rent_sale.prs_icon"/><div><strong><t t-out="'{:,.0f}'.format(price_per_m2)"/></strong><span>Price per m²</span></div></div>
+                            </div>
+
+                            <div class="prs-section" t-if="property.description">
+                                <h3>About this property</h3>
+                                <div class="prs-desc" t-field="property.description"/>
+                            </div>
+
+                            <div class="prs-section" t-if="property.amenity_ids">
+                                <h3>Features &amp; amenities</h3>
+                                <div class="prs-chips">
+                                    <span class="prs-chip" t-foreach="property.amenity_ids" t-as="amenity">
+                                        <t t-set="icon" t-value="'check'"/><t t-call="property_rent_sale.prs_icon"/> <t t-out="amenity.name"/>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="prs-section">
+                                <h3>Location</h3>
+                                <p class="prs-muted mb-3">
+                                    <t t-out="property.district"/><t t-if="property.district and property.city">, </t><t t-out="property.city"/>
+                                </p>
+                                <div t-if="map_url" class="prs-map prs-map-detail">
+                                    <iframe t-att-src="map_url" t-att-title="property.name" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </div>
+
+                            <div class="prs-section" t-if="property.usage in ('sale', 'both') and property.sale_price" id="prs-mortgage"
+                                 t-att-data-price="property.sale_price">
+                                <h3>Mortgage calculator</h3>
+                                <div class="prs-calc">
+                                    <label>Down payment (%)<input type="number" min="0" max="100" value="20" data-mort="down"/></label>
+                                    <label>Loan term (years)<input type="number" min="1" max="30" value="25" data-mort="years"/></label>
+                                    <label>Interest rate (%)<input type="number" min="0" max="20" step="0.1" value="5" data-mort="rate"/></label>
+                                </div>
+                                <div class="prs-calc-result">
+                                    <span>Estimated monthly payment</span>
+                                    <strong id="prs-mort-monthly">—</strong>
+                                    <span class="prs-muted">Estimate only. Confirm with your bank.</span>
+                                </div>
+                            </div>
+
+                            <div class="prs-section prs-similar" t-if="similar">
+                                <h3>Similar properties</h3>
+                                <div class="row g-3">
+                                    <t t-foreach="similar" t-as="item">
+                                        <div class="col-sm-6">
+                                            <t t-set="prop" t-value="item"/>
+                                            <t t-set="card_class" t-value="''"/>
+                                            <t t-call="property_rent_sale.property_card"/>
+                                        </div>
+                                    </t>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <aside class="prs-aside">
+                                <div class="prs-offer">
+                                    <div class="prs-price-big" t-if="property.usage in ('rent', 'both') and property.rent_price">
+                                        <span t-field="property.rent_price" t-options="{'widget': 'monetary', 'display_currency': property.currency_id}"/>
+                                        <small>/ month</small>
+                                    </div>
+                                    <div class="prs-price-big prs-price-sale" t-if="property.usage in ('sale', 'both') and property.sale_price">
+                                        <span t-field="property.sale_price" t-options="{'widget': 'monetary', 'display_currency': property.currency_id}"/>
+                                        <small>sale price</small>
+                                    </div>
+
+                                    <div class="prs-cta">
+                                        <a t-if="property.usage in ('rent', 'both') and property.rent_price" class="prs-btn prs-btn-rent" href="?intent=rent#enquiry">
+                                            <t t-set="icon" t-value="'key'"/><t t-call="property_rent_sale.prs_icon"/> Rent this property</a>
+                                        <a t-if="property.usage in ('sale', 'both') and property.sale_price" class="prs-btn prs-btn-sale" href="?intent=buy#enquiry">
+                                            <t t-set="icon" t-value="'shopping_bag'"/><t t-call="property_rent_sale.prs_icon"/> Buy this property</a>
+                                        <a class="prs-btn prs-btn-outline" href="?intent=info#enquiry">
+                                            <t t-set="icon" t-value="'event_available'"/><t t-call="property_rent_sale.prs_icon"/> Book a viewing</a>
+                                    </div>
+
+                                    <div t-if="agent" class="prs-agent-mini">
+                                        <div class="prs-avatar"><t t-out="agent['name'][:1]"/></div>
+                                        <div>
+                                            <strong><t t-out="agent['name']"/></strong>
+                                            <div class="prs-muted small">Listing agent</div>
+                                        </div>
+                                        <div class="prs-agent-actions">
+                                            <a t-if="agent['phone']" class="prs-icon-btn" t-att-href="'tel:%s' % agent['phone']" aria-label="Call agent">
+                                                <t t-set="icon" t-value="'phone'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                                            <a t-if="agent['email']" class="prs-icon-btn" t-att-href="'mailto:%s' % agent['email']" aria-label="Email agent">
+                                                <t t-set="icon" t-value="'mail'"/><t t-call="property_rent_sale.prs_icon"/></a>
+                                        </div>
+                                    </div>
+
+                                    <div id="enquiry" class="prs-enquiry">
+                                        <h5>Send your request</h5>
+                                        <form class="prs-form" t-attf-action="/properties/#{property.id}/inquiry" method="post">
+                                            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                            <div class="prs-intent">
+                                                <t t-set="selected" t-value="intent or ('rent' if property.usage == 'rent' else ('buy' if property.usage == 'sale' else 'info'))"/>
+                                                <t t-if="property.usage in ('rent', 'both') and property.rent_price">
+                                                    <input type="radio" id="intent_rent" name="intent" value="rent" t-att-checked="selected == 'rent'"/>
+                                                    <label for="intent_rent">Rent</label>
+                                                </t>
+                                                <t t-if="property.usage in ('sale', 'both') and property.sale_price">
+                                                    <input type="radio" id="intent_buy" name="intent" value="buy" t-att-checked="selected == 'buy'"/>
+                                                    <label for="intent_buy">Buy</label>
+                                                </t>
+                                                <input type="radio" id="intent_info" name="intent" value="info" t-att-checked="selected == 'info'"/>
+                                                <label for="intent_info">Info</label>
+                                            </div>
+                                            <input type="text" name="name" class="form-control mb-2" placeholder="Your full name" required="required"/>
+                                            <input type="email" name="email" class="form-control mb-2" placeholder="Email address" required="required"/>
+                                            <input type="tel" name="phone" class="form-control mb-2" placeholder="Phone (optional)"/>
+                                            <label class="prs-label" for="preferred_date">Preferred viewing date</label>
+                                            <input id="preferred_date" type="date" name="preferred_date" class="form-control mb-2"/>
+                                            <textarea name="message" rows="3" class="form-control mb-3" placeholder="Tell us a little about what you need..."></textarea>
+                                            <button type="submit" class="prs-submit">
+                                                <t t-set="icon" t-value="'send'"/><t t-call="property_rent_sale.prs_icon"/> Send request</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </aside>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= LIST YOUR PROPERTY ================= -->
+    <template id="list_property_page" name="List Your Property">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure prs-page">
+                <section class="prs-page-hero">
+                    <div class="container">
+                        <h1>List your property with us</h1>
+                        <p>Tell us about your property. Our team will review it and contact you within two working days.</p>
+                    </div>
+                </section>
+                <section class="container prs-listing-wrap">
+                    <div class="row g-4">
+                        <div class="col-lg-7">
+                            <div t-if="sent" class="prs-notice prs-notice-ok">
+                                Thank you. We received your request and will contact you shortly.
+                            </div>
+                            <div t-if="error == 'missing'" class="prs-notice prs-notice-err">
+                                Please enter your name and a valid email address.
+                            </div>
+                            <div class="prs-section">
+                                <form method="post" action="/list-your-property/submit" class="prs-form">
+                                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_name">Your name</label>
+                                            <input id="lp_name" type="text" name="name" class="form-control" required="required"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_email">Email</label>
+                                            <input id="lp_email" type="email" name="email" class="form-control" required="required"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_phone">Phone</label>
+                                            <input id="lp_phone" type="tel" name="phone" class="form-control"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_purpose">I want to</label>
+                                            <select id="lp_purpose" name="purpose" class="form-select">
+                                                <option value="rent">Rent out my property</option>
+                                                <option value="sale">Sell my property</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_type">Property type</label>
+                                            <select id="lp_type" name="type_id" class="form-select">
+                                                <option value="">Select type</option>
+                                                <t t-foreach="property_types" t-as="ptype">
+                                                    <option t-att-value="ptype.id"><t t-out="ptype.name"/></option>
+                                                </t>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_city">City</label>
+                                            <input id="lp_city" type="text" name="city" class="form-control"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_district">Area / district</label>
+                                            <input id="lp_district" type="text" name="district" class="form-control"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_area">Area (m²)</label>
+                                            <input id="lp_area" type="number" min="0" step="any" name="area" class="form-control"/>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="prs-label" for="lp_price">Expected price</label>
+                                            <input id="lp_price" type="number" min="0" step="any" name="expected_price" class="form-control"/>
+                                        </div>
+                                        <div class="col-12">
+                                            <label class="prs-label" for="lp_msg">Details</label>
+                                            <textarea id="lp_msg" name="message" rows="4" class="form-control" placeholder="Bedrooms, condition, features, availability..."></textarea>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="prs-submit mt-3">
+                                        <t t-set="icon" t-value="'send'"/><t t-call="property_rent_sale.prs_icon"/> Send listing request</button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="prs-why prs-why-stack">
+                                <div class="prs-why-item">
+                                    <span class="prs-why-icon"><t t-set="icon" t-value="'user'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                    <h4>A dedicated agent</h4>
+                                    <p>One expert manages your listing from photos to the final contract.</p>
+                                </div>
+                                <div class="prs-why-item">
+                                    <span class="prs-why-icon"><t t-set="icon" t-value="'star'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                    <h4>Featured placement</h4>
+                                    <p>Top listings appear on the home page and in area search results.</p>
+                                </div>
+                                <div class="prs-why-item">
+                                    <span class="prs-why-icon"><t t-set="icon" t-value="'shield'"/><t t-call="property_rent_sale.prs_icon"/></span>
+                                    <h4>Secure enquiries</h4>
+                                    <p>Your contact details are shared only with qualified, verified enquirers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

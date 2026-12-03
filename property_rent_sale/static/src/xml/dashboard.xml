@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="property_rent_sale.Dashboard">
+        <div class="prs-dashboard o_action_manager_content">
+            <div class="prs-dash-head">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p class="prs-dash-sub">A quick view of your properties, rent and activity.</p>
+                </div>
+                <button class="btn btn-primary" t-on-click="this.addProperty">Add property</button>
+            </div>
+
+            <div t-if="this.state.loading" class="prs-dash-state">Loading…</div>
+            <div t-elif="this.state.error" class="alert alert-danger" role="alert"><t t-out="this.state.error"/></div>
+            <div t-elif="!this.state.data" class="alert alert-danger" role="alert">
+                <t t-out="this.state.error or 'The dashboard could not be loaded. Please refresh the page.'"/>
+            </div>
+
+            <t t-else="">
+                <!-- Four key figures -->
+                <div class="prs-kpis">
+                    <div class="prs-kpi">
+                        <div class="prs-kpi-label">Occupancy rate</div>
+                        <div class="prs-kpi-value" t-if="this.state.data.kpis.occupancy !== null"><t t-out="this.state.data.kpis.occupancy"/>%</div>
+                        <div class="prs-kpi-value prs-kpi-empty" t-else="">No rentable units</div>
+                        <div class="prs-kpi-sub"><t t-out="this.state.data.kpis.occupied"/> of <t t-out="this.state.data.kpis.rentable"/> units rented</div>
+                    </div>
+                    <div class="prs-kpi">
+                        <div class="prs-kpi-label">Monthly rent</div>
+                        <div class="prs-kpi-value"><t t-out="this.money(this.state.data.kpis.rent_roll)"/></div>
+                        <div class="prs-kpi-sub"><t t-out="this.state.data.kpis.tenants"/> active tenants</div>
+                    </div>
+                    <div class="prs-kpi">
+                        <div class="prs-kpi-label">Outstanding rent</div>
+                        <div class="prs-kpi-value"><t t-out="this.money(this.state.data.kpis.outstanding)"/></div>
+                        <div class="prs-kpi-sub">Invoices not yet paid</div>
+                    </div>
+                    <div class="prs-kpi">
+                        <div class="prs-kpi-label">Open maintenance</div>
+                        <div class="prs-kpi-value"><t t-out="this.state.data.kpis.maintenance_open"/></div>
+                        <div class="prs-kpi-sub">New or in progress</div>
+                    </div>
+                </div>
+
+                <div class="prs-row">
+                    <section class="prs-card prs-span-8">
+                        <header class="prs-card-head">
+                            <h2>Rent per month</h2>
+                            <span class="prs-card-note">Last 12 months</span>
+                        </header>
+                        <div class="prs-chart-box">
+                            <canvas t-ref="this.revenueChart.ref"/>
+                        </div>
+                    </section>
+
+                    <section class="prs-card prs-span-4">
+                        <header class="prs-card-head">
+                            <h2>Occupancy</h2>
+                        </header>
+                        <div class="prs-donut-box">
+                            <canvas t-ref="this.occupancyChart.ref"/>
+                            <div class="prs-donut-center">
+                                <span class="prs-donut-total"><t t-out="this.state.data.kpis.rentable"/></span>
+                                <span class="prs-donut-label">units</span>
+                            </div>
+                        </div>
+                        <ul class="prs-legend">
+                            <li><span class="prs-dot prs-dot-navy"/> Rented <strong><t t-out="this.state.data.occupancy.occupied"/></strong></li>
+                            <li><span class="prs-dot prs-dot-gold"/> Vacant <strong><t t-out="this.state.data.occupancy.vacant"/></strong></li>
+                            <li><span class="prs-dot prs-dot-muted"/> Other <strong><t t-out="this.state.data.occupancy.other"/></strong></li>
+                        </ul>
+                    </section>
+                </div>
+
+                <div class="prs-row">
+                    <section class="prs-card prs-span-7">
+                        <header class="prs-card-head">
+                            <h2>Properties</h2>
+                            <a href="#" class="prs-link" t-on-click.prevent="() => this.openList('property.property')">View all</a>
+                        </header>
+                        <div t-if="!this.state.data.properties.length" class="prs-empty">
+                            <p>No properties yet.</p>
+                            <a href="#" class="prs-link" t-on-click.prevent="this.addProperty">Add your first property</a>
+                        </div>
+                        <table t-else="" class="prs-table">
+                            <thead>
+                                <tr><th>Property</th><th>Tenant</th><th>Status</th><th class="prs-num">Rent / month</th></tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="this.state.data.properties" t-as="p" t-key="p.id">
+                                    <tr class="prs-row-link" t-on-click="() => this.openRecord('property.property', p.id)">
+                                        <td>
+                                            <div class="prs-prop-name"><t t-out="p.name"/></div>
+                                            <div class="prs-muted"><t t-out="p.district"/></div>
+                                        </td>
+                                        <td><t t-out="p.tenant || '—'"/></td>
+                                        <td><span t-attf-class="prs-badge prs-badge-{{p.state}}"><t t-out="this.stateLabel(p.state)"/></span></td>
+                                        <td class="prs-num"><t t-if="p.rent">
+                                            <t t-out="this.money(p.rent)"/></t><t t-else="">—</t></td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                    </section>
+
+                    <section class="prs-card prs-span-5">
+                        <header class="prs-card-head">
+                            <h2>Recent activity</h2>
+                        </header>
+                        <div t-if="!this.state.data.activity.length" class="prs-empty">
+                            <p>No recent activity.</p>
+                        </div>
+                        <ul t-else="" class="prs-activity">
+                            <t t-foreach="this.state.data.activity" t-as="a" t-key="a.id">
+                                <li class="prs-activity-item" t-on-click="() => this.openRecord(a.model, a.res_id)">
+                                    <div class="prs-activity-record"><t t-out="a.record"/></div>
+                                    <div class="prs-activity-text"><t t-out="a.text"/></div>
+                                    <div class="prs-muted"><t t-out="a.author"/> · <t t-out="this.timeAgo(a.date)"/></div>
+                                </li>
+                            </t>
+                        </ul>
+                    </section>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

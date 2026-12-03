@@ -1,0 +1,46 @@
+id,name,model_id,group_id/id,operation,domain
+access_property_type_public,Property type: website visitors read,property.type,base.group_public,r,
+access_property_type_user,Property type: users read,property.type,property_rent_sale.group_property_user,r,
+access_property_type_manager,Property type: managers manage,property.type,property_rent_sale.group_property_manager,crud,
+access_property_amenity_public,Amenity: website visitors read,property.amenity,base.group_public,r,
+access_property_amenity_user,Amenity: users read,property.amenity,property_rent_sale.group_property_user,r,
+access_property_amenity_manager,Amenity: managers manage,property.amenity,property_rent_sale.group_property_manager,crud,
+access_property_property_public,Property: website visitors see published only,property.property,base.group_public,r,"[('is_published', '=', True), ('active', '=', True)]"
+access_property_property_user,Property: users read,property.property,property_rent_sale.group_property_user,r,
+access_property_property_user_write,Property: users edit,property.property,property_rent_sale.group_property_user,cu,
+access_property_property_manager,Property: managers manage,property.property,property_rent_sale.group_property_manager,crud,
+access_property_property_portal,Property: tenants read their leased property,property.property,base.group_portal,r,"[('contract_ids.tenant_id', '=', user.partner_id.id)]"
+access_property_contract_user,Lease: users create and edit,property.contract,property_rent_sale.group_property_user,cru,
+access_property_contract_manager,Lease: managers manage,property.contract,property_rent_sale.group_property_manager,crud,
+access_property_contract_portal,Lease: tenants read their own leases,property.contract,base.group_portal,r,"[('tenant_id', '=', user.partner_id.id)]"
+access_property_rent_schedule_user,Rent schedule: users read,property.rent.schedule,property_rent_sale.group_property_user,r,
+access_property_rent_schedule_manager,Rent schedule: managers manage,property.rent.schedule,property_rent_sale.group_property_manager,crud,
+access_property_rent_schedule_portal,Rent schedule: tenants read their own,property.rent.schedule,base.group_portal,r,"[('contract_id.tenant_id', '=', user.partner_id.id)]"
+access_property_sale_user,Sale: users create and edit,property.sale,property_rent_sale.group_property_user,cru,
+access_property_sale_manager,Sale: managers manage,property.sale,property_rent_sale.group_property_manager,crud,
+access_property_maintenance_user,Maintenance: users create and edit,property.maintenance,property_rent_sale.group_property_user,cru,
+access_property_maintenance_manager,Maintenance: managers manage,property.maintenance,property_rent_sale.group_property_manager,crud,
+access_property_maintenance_portal,Maintenance: tenants read their own requests,property.maintenance,base.group_portal,r,"[('partner_id', '=', user.partner_id.id)]"
+access_property_inquiry_user,Enquiry: users read and edit,property.inquiry,property_rent_sale.group_property_user,cru,
+access_property_inquiry_manager,Enquiry: managers manage,property.inquiry,property_rent_sale.group_property_manager,crud,
+access_property_image_public,Photo: website visitors see photos of published properties,property.image,base.group_public,r,"[('property_id.is_published', '=', True)]"
+access_property_image_user,Photo: users read,property.image,property_rent_sale.group_property_user,r,
+access_property_image_user_write,Photo: users edit,property.image,property_rent_sale.group_property_user,cru,
+access_property_image_manager,Photo: managers manage,property.image,property_rent_sale.group_property_manager,crud,
+access_property_listing_request_user,Listing request: users read and edit,property.listing.request,property_rent_sale.group_property_user,cru,
+access_property_listing_request_manager,Listing request: managers manage,property.listing.request,property_rent_sale.group_property_manager,crud,
+access_property_favorite_user,Saved property: users read,property.favorite,property_rent_sale.group_property_user,r,
+access_property_favorite_manager,Saved property: managers manage,property.favorite,property_rent_sale.group_property_manager,crud,
+access_property_type_portal,Property type: portal users read,property.type,base.group_portal,r,
+access_property_amenity_portal,Amenity: portal users read,property.amenity,base.group_portal,r,
+access_property_property_portal_published,Property: portal users see published properties,property.property,base.group_portal,r,"[('is_published', '=', True), ('active', '=', True)]"
+access_property_image_portal,Photo: portal users see photos of published properties,property.image,base.group_portal,r,"[('property_id.is_published', '=', True)]"
+access_property_site_setting_public,Website settings: visitors read,property.site.setting,base.group_public,r,
+access_property_site_setting_portal,Website settings: portal users read,property.site.setting,base.group_portal,r,
+access_property_site_setting_manager,Website settings: managers manage,property.site.setting,property_rent_sale.group_property_manager,crud,
+access_property_site_link_public,Website links: visitors see active links,property.site.link,base.group_public,r,"[('active', '=', True)]"
+access_property_site_link_portal,Website links: portal users see active links,property.site.link,base.group_portal,r,"[('active', '=', True)]"
+access_property_site_link_manager,Website links: managers manage,property.site.link,property_rent_sale.group_property_manager,crud,
+access_property_site_page_public,Website pages: visitors see active pages,property.site.page,base.group_public,r,"[('active', '=', True)]"
+access_property_site_page_portal,Website pages: portal users see active pages,property.site.page,base.group_portal,r,"[('active', '=', True)]"
+access_property_site_page_manager,Website pages: managers manage,property.site.page,property_rent_sale.group_property_manager,crud,

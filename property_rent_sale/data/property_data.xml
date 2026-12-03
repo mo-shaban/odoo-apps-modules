@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <data noupdate="1">
+        <record id="product_property_rent" model="product.product">
+            <field name="name">Property Rent</field>
+            <field name="type">service</field>
+            <field name="list_price">0</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">False</field>
+        </record>
+        <record id="product_property_sale" model="product.product">
+            <field name="name">Property Sale</field>
+            <field name="type">service</field>
+            <field name="list_price">0</field>
+            <field name="sale_ok">True</field>
+            <field name="purchase_ok">False</field>
+        </record>
+
+        <record id="property_type_apartment" model="property.type">
+            <field name="name">Apartment</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="property_type_villa" model="property.type">
+            <field name="name">Villa</field>
+            <field name="sequence">20</field>
+        </record>
+        <record id="property_type_office" model="property.type">
+            <field name="name">Office</field>
+            <field name="sequence">30</field>
+        </record>
+        <record id="property_type_shop" model="property.type">
+            <field name="name">Shop</field>
+            <field name="sequence">40</field>
+        </record>
+        <record id="property_type_land" model="property.type">
+            <field name="name">Land</field>
+            <field name="sequence">50</field>
+        </record>
+
+        <record id="property_amenity_parking" model="property.amenity">
+            <field name="name">Parking</field>
+        </record>
+        <record id="property_amenity_pool" model="property.amenity">
+            <field name="name">Swimming Pool</field>
+        </record>
+        <record id="property_amenity_gym" model="property.amenity">
+            <field name="name">Gym</field>
+        </record>
+        <record id="property_amenity_security" model="property.amenity">
+            <field name="name">24/7 Security</field>
+        </record>
+        <record id="property_amenity_garden" model="property.amenity">
+            <field name="name">Garden</field>
+        </record>
+        <record id="property_amenity_furnished" model="property.amenity">
+            <field name="name">Furnished</field>
+        </record>
+
+        <record id="property_amenity_balcony" model="property.amenity">
+            <field name="name">Balcony</field>
+        </record>
+        <record id="property_amenity_ac" model="property.amenity">
+            <field name="name">Central A/C</field>
+        </record>
+        <record id="property_amenity_elevator" model="property.amenity">
+            <field name="name">Elevator</field>
+        </record>
+        <record id="property_amenity_sea" model="property.amenity">
+            <field name="name">Sea View</field>
+        </record>
+        <record id="property_amenity_playground" model="property.amenity">
+            <field name="name">Kids Play Area</field>
+        </record>
+        <record id="property_amenity_maid" model="property.amenity">
+            <field name="name">Maid Room</field>
+        </record>
+    </data>
+</odoo>

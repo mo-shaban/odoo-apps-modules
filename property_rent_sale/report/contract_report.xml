@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <record id="action_report_property_contract" model="ir.actions.report">
+        <field name="name">Lease Contract</field>
+        <field name="model">property.contract</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">property_rent_sale.report_property_contract</field>
+        <field name="print_report_name">'Lease - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_property_contract"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_property_contract">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Lease Agreement <span t-out="doc.name"/></h2>
+                        <table class="table table-sm">
+                            <tr><th style="width:30%">Property</th><td t-out="doc.property_id.display_name"/></tr>
+                            <tr><th>Landlord</th><td t-out="doc.landlord_id.display_name"/></tr>
+                            <tr><th>Tenant</th><td t-out="doc.tenant_id.display_name"/></tr>
+                            <tr><th>Term</th><td><span t-out="doc.start_date"/> to <span t-out="doc.end_date"/></td></tr>
+                            <tr><th>Rent per month</th><td t-out="doc.rent_amount" t-options="{'widget': 'monetary', 'display_currency': doc.currency_id}"/></tr>
+                            <tr><th>Billing frequency</th><td t-out="dict(doc._fields['payment_frequency'].selection).get(doc.payment_frequency)"/></tr>
+                            <tr><th>Security deposit</th><td t-out="doc.deposit_amount" t-options="{'widget': 'monetary', 'display_currency': doc.currency_id}"/></tr>
+                        </table>
+                        <h4>Rent Schedule</h4>
+                        <table class="table table-sm">
+                            <thead>
+                                <tr><th>#</th><th>Period</th><th>Due date</th><th class="text-end">Amount</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="doc.schedule_ids" t-as="line">
+                                    <td><span t-out="line.sequence"/></td>
+                                    <td><span t-out="line.period_start"/> to <span t-out="line.period_end"/></td>
+                                    <td><span t-out="line.due_date"/></td>
+                                    <td class="text-end" t-out="line.amount" t-options="{'widget': 'monetary', 'display_currency': doc.currency_id}"/>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <h4>Terms</h4>
+                        <div t-out="doc.notes"/>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

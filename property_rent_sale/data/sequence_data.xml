@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <record id="seq_property_property" model="ir.sequence">
+        <field name="name">Property</field>
+        <field name="code">property.property</field>
+        <field name="prefix">PRP/</field>
+        <field name="padding">5</field>
+    </record>
+    <record id="seq_property_contract" model="ir.sequence">
+        <field name="name">Lease Contract</field>
+        <field name="code">property.contract</field>
+        <field name="prefix">LSE/</field>
+        <field name="padding">5</field>
+    </record>
+    <record id="seq_property_sale" model="ir.sequence">
+        <field name="name">Property Sale</field>
+        <field name="code">property.sale</field>
+        <field name="prefix">SAL/</field>
+        <field name="padding">5</field>
+    </record>
+    <record id="seq_property_maintenance" model="ir.sequence">
+        <field name="name">Maintenance Request</field>
+        <field name="code">property.maintenance</field>
+        <field name="prefix">MNT/</field>
+        <field name="padding">5</field>
+    </record>
+</odoo>

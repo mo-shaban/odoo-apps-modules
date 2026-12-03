@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <!-- Sidebar: one level, plain labels. Each item opens one screen. -->
+    <menuitem id="menu_property_root" name="Property"
+              web_icon="property_rent_sale,static/description/icon.png" sequence="60"
+              groups="group_property_user"/>
+
+    <menuitem id="menu_property_dashboard" name="Dashboard" parent="menu_property_root"
+              action="action_property_dashboard" sequence="10"/>
+    <menuitem id="menu_property_properties" name="Properties" parent="menu_property_root"
+              action="action_property_property" sequence="20"/>
+    <menuitem id="menu_property_contracts" name="Leases" parent="menu_property_root"
+              action="action_property_contract" sequence="30"/>
+    <menuitem id="menu_property_sales" name="Sales" parent="menu_property_root"
+              action="action_property_sale" sequence="40"/>
+    <menuitem id="menu_property_maintenance" name="Maintenance" parent="menu_property_root"
+              action="action_property_maintenance" sequence="50"/>
+
+    <!-- Requests from the website and the app: one group, two plain items -->
+    <menuitem id="menu_property_requests" name="Requests" parent="menu_property_root" sequence="60">
+        <menuitem id="menu_property_inquiries" name="Enquiries" action="action_property_inquiry" sequence="10"/>
+        <menuitem id="menu_property_listing_requests" name="Listing requests"
+                  action="action_property_listing_request" sequence="20"/>
+    </menuitem>
+
+    <!-- Setup: rarely used, kept together and out of the way -->
+    <menuitem id="menu_property_config" name="Settings" parent="menu_property_root" sequence="90"
+              groups="group_property_manager"/>
+    <menuitem id="menu_property_type_config" name="Property Types" parent="menu_property_config"
+              action="action_property_type" sequence="10"/>
+    <menuitem id="menu_property_amenity_config" name="Amenities" parent="menu_property_config"
+              action="action_property_amenity" sequence="20"/>
+    <menuitem id="menu_property_site_settings" name="Website Settings" parent="menu_property_config"
+              action="action_property_site_setting_open" sequence="30"/>
+    <menuitem id="menu_property_site_pages" name="Website Pages" parent="menu_property_config"
+              action="action_property_site_page" sequence="40"/>
+    <menuitem id="menu_property_site_links" name="Navigation &amp; Footer Links" parent="menu_property_config"
+              action="action_property_site_link" sequence="50"/>
+</odoo>

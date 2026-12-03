@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <!-- ================= THEME COLOURS (injected into every public page) ================= -->
+    <template id="prs_site_style" name="Property site colours">
+        <t t-set="prs_site" t-value="request.env['property.site.setting'].get_site()"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Cairo:wght@400;600;700&amp;display=swap"/>
+        <style>
+            :root {
+            <t t-foreach="request.env['property.site.setting']._css_vars(prs_site).items()" t-as="var">
+                <t t-out="var[0]"/>: <t t-out="var[1]"/>;
+            </t>
+            }
+            header.o_header_standard, header.o_header_standard .navbar {
+                background-color: var(--prs-header-bg) !important;
+            }
+            header.o_header_standard .nav-link, header.o_header_standard .navbar-brand {
+                color: var(--prs-header-text) !important;
+            }
+        </style>
+    </template>
+
+    <template id="prs_site_head" name="Property site colours in head" inherit_id="website.layout">
+        <xpath expr="//head" position="inside">
+            <t t-call="property_rent_sale.prs_site_style"/>
+        </xpath>
+    </template>
+
+    <!-- ================= FOOTER (replaces the default footer, fully configurable) ================= -->
+    <template id="prs_footer" name="Property footer" inherit_id="website.footer_custom">
+        <xpath expr="//div[@id='footer']" position="replace">
+            <t t-set="prs_site" t-value="request.env['property.site.setting'].get_site()"/>
+            <div id="footer" class="prs-footer oe_structure oe_structure_solo text-break" t-if="not no_footer">
+                <div class="container">
+                    <div class="row g-4 prs-footer-main">
+                        <div class="col-lg-4">
+                            <div class="prs-footer-brand"><t t-out="prs_site.brand_name or request.env.company.name"/></div>
+                            <p class="prs-footer-about" t-if="prs_site.footer_about"><t t-out="prs_site.footer_about"/></p>
+                            <div class="prs-footer-social">
+                                <a t-if="prs_site.facebook_url" t-att-href="prs_site.facebook_url" target="_blank" rel="noopener">Facebook</a>
+                                <a t-if="prs_site.x_url" t-att-href="prs_site.x_url" target="_blank" rel="noopener">X</a>
+                                <a t-if="prs_site.instagram_url" t-att-href="prs_site.instagram_url" target="_blank" rel="noopener">Instagram</a>
+                                <a t-if="prs_site.linkedin_url" t-att-href="prs_site.linkedin_url" target="_blank" rel="noopener">LinkedIn</a>
+                                <a t-if="prs_site.youtube_url" t-att-href="prs_site.youtube_url" target="_blank" rel="noopener">YouTube</a>
+                                <a t-if="prs_site.whatsapp" t-att-href="'https://wa.me/%s' % prs_site.whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-2">
+                            <h6 class="prs-footer-head">Explore</h6>
+                            <ul class="prs-footer-links">
+                                <t t-foreach="request.env['property.site.link'].sudo().search([('active', '=', True), ('location', '=', 'footer_explore')])" t-as="link">
+                                    <li><a t-att-href="link.url" t-att-target="'_blank' if link.open_in_new_tab else None" t-att-rel="'noopener' if link.open_in_new_tab else None"><t t-out="link.name"/></a></li>
+                                </t>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-lg-2">
+                            <h6 class="prs-footer-head">Company</h6>
+                            <ul class="prs-footer-links">
+                                <t t-foreach="request.env['property.site.link'].sudo().search([('active', '=', True), ('location', '=', 'footer_company')])" t-as="link">
+                                    <li><a t-att-href="link.url" t-att-target="'_blank' if link.open_in_new_tab else None" t-att-rel="'noopener' if link.open_in_new_tab else None"><t t-out="link.name"/></a></li>
+                                </t>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-lg-2">
+                            <h6 class="prs-footer-head">Legal</h6>
+                            <ul class="prs-footer-links">
+                                <t t-foreach="request.env['property.site.link'].sudo().search([('active', '=', True), ('location', '=', 'footer_legal')])" t-as="link">
+                                    <li><a t-att-href="link.url" t-att-target="'_blank' if link.open_in_new_tab else None" t-att-rel="'noopener' if link.open_in_new_tab else None"><t t-out="link.name"/></a></li>
+                                </t>
+                            </ul>
+                        </div>
+                        <div class="col-lg-2" t-if="prs_site.show_contact_in_footer and (prs_site.phone or prs_site.email or prs_site.address)">
+                            <h6 class="prs-footer-head">Contact</h6>
+                            <ul class="prs-footer-contact">
+                                <li t-if="prs_site.phone"><a t-att-href="'tel:%s' % prs_site.phone"><t t-out="prs_site.phone"/></a></li>
+                                <li t-if="prs_site.email"><a t-att-href="'mailto:%s' % prs_site.email"><t t-out="prs_site.email"/></a></li>
+                                <li t-if="prs_site.address"><t t-out="prs_site.address"/></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="prs-footer-bottom">
+                        <span><t t-out="prs_site.get_copyright()"/></span>
+                        <span t-if="prs_site.tagline"><t t-out="prs_site.tagline"/></span>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- ================= CONTENT PAGE (About us, Contact, Privacy...) ================= -->
+    <template id="site_page" name="Website page">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure prs-page">
+                <section class="prs-page-hero prs-page-hero-slim">
+                    <div class="container">
+                        <h1 t-out="page.name"/>
+                    </div>
+                </section>
+                <section class="container prs-content-wrap">
+                    <article class="prs-section prs-content">
+                        <div t-field="page.body"/>
+                    </article>
+                    <div class="prs-section prs-contact-card" t-if="page.show_contact">
+                        <t t-set="prs_site" t-value="request.env['property.site.setting'].get_site()"/>
+                        <h3>Contact us</h3>
+                        <ul class="prs-footer-contact prs-contact-list">
+                            <li t-if="prs_site.phone"><t t-set="icon" t-value="'phone'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <a t-att-href="'tel:%s' % prs_site.phone"><t t-out="prs_site.phone"/></a></li>
+                            <li t-if="prs_site.email"><t t-set="icon" t-value="'mail'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <a t-att-href="'mailto:%s' % prs_site.email"><t t-out="prs_site.email"/></a></li>
+                            <li t-if="prs_site.address"><t t-set="icon" t-value="'location_on'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <span><t t-out="prs_site.address"/></span></li>
+                            <li t-if="prs_site.working_hours"><t t-set="icon" t-value="'calendar_today'"/><t t-call="property_rent_sale.prs_icon"/>
+                                <span><t t-out="prs_site.working_hours"/></span></li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

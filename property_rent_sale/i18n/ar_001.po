@@ -1,0 +1,3817 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ar_001\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_kanban
+msgid "/mo"
+msgstr "/شهر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "1 listing"
+msgstr "عقار واحد"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_security
+msgid "24/7 Security"
+msgstr "أمن على مدار الساعة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<small>/ month</small>"
+msgstr "<small>/ شهرياً</small>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<small>sale price</small>"
+msgstr "<small>سعر البيع</small>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+msgid "<span class=\"period\">/ month</span>"
+msgstr "<span class=\"period\">/ شهرياً</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span class=\"prs-badge prs-badge-both\">Rent or sale</span>"
+msgstr "<span class=\"prs-badge prs-badge-both\">للإيجار أو البيع</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span class=\"prs-badge prs-badge-rent\">For rent</span>"
+msgstr "<span class=\"prs-badge prs-badge-rent\">للإيجار</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span class=\"prs-badge prs-badge-sale\">For sale</span>"
+msgstr "<span class=\"prs-badge prs-badge-sale\">للبيع</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "<span class=\"prs-eyebrow\">Property management and real estate</span>"
+msgstr "<span class=\"prs-eyebrow\">إدارة العقارات والخدمات العقارية</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "<span class=\"prs-eyebrow\">What we do</span>"
+msgstr "<span class=\"prs-eyebrow\">ما نقدمه</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>/</span>"
+msgstr "<span>/</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Area</span>"
+msgstr "<span>المساحة</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Bathrooms</span>"
+msgstr "<span>دورات المياه</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Bedrooms</span>"
+msgstr "<span>غرف النوم</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid ""
+"<span>Estimated monthly payment</span>\n"
+"                                    <strong id=\"prs-mort-monthly\">—</strong>\n"
+"                                    <span class=\"prs-muted\">Estimate only. Confirm with your bank.</span>"
+msgstr "<span>الدفعة الشهرية التقديرية</span>\n                                    <strong id=\"prs-mort-monthly\">—</strong>\n                                    <span class=\"prs-muted\">تقدير تقريبي فقط. تأكد من البنك.</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Floor</span>"
+msgstr "<span>الطابق</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Furnishing</span>"
+msgstr "<span>التأثيث</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Parking</span>"
+msgstr "<span>مواقف السيارات</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Price per m²</span>"
+msgstr "<span>السعر للمتر المربع</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "<span>Properties</span>"
+msgstr "<span>العقارات</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Save</span>"
+msgstr "<span>حفظ</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "<span>Search</span>"
+msgstr "<span>بحث</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Share</span>"
+msgstr "<span>مشاركة</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_page_form
+msgid "<span>View on website</span>"
+msgstr "<span>عرض على الموقع</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "<span>Year built</span>"
+msgstr "<span>سنة البناء</span>"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "A dedicated agent"
+msgstr "وكيل مخصص"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_property.py:0
+msgid ""
+"A property with a running lease cannot be made available. Terminate or "
+"expire the lease first."
+msgstr "لا يمكن إتاحة عقار لديه عقد إيجار ساري. أنهِ العقد أو انتهِ منه أولاً."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "A quick view of your properties, rent and activity."
+msgstr "نظرة سريعة على عقاراتك وإيجاراتك ونشاطك."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "About this property"
+msgstr "عن هذا العقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__accent_color
+msgid "Accent Color (rent)"
+msgstr "لون التمييز (الإيجار)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_api_token__kind__access
+msgid "Access"
+msgstr "وصول"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__access_warning
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__access_warning
+msgid "Access warning"
+msgstr "تحذير الوصول"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_needaction
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_needaction
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_needaction
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_needaction
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_needaction
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__active
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__active
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_exception_decoration
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_exception_decoration
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_exception_decoration
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_exception_decoration
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_exception_decoration
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_plans_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_plans_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_plans_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_plans_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_plans_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_plans_ids
+msgid "Activity Plans"
+msgstr "خطط الأنشطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_type_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_type_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_type_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_type_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_type_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_site_link
+msgid "Add a link"
+msgstr "أضف رابطاً"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Add property"
+msgstr "إضافة عقار"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_property
+msgid "Add your first property"
+msgstr "أضف أول عقار لك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__address
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Address"
+msgstr "العنوان"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__slug
+msgid "Address (slug)"
+msgstr "العنوان (المعرّف)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_page__show_contact
+msgid "Adds the phone, email, address and hours from Website Settings."
+msgstr "يضيف الهاتف والبريد الإلكتروني والعنوان ومواعيد العمل من إعدادات الموقع."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "All"
+msgstr "الكل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "All areas"
+msgstr "جميع المناطق"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "All properties"
+msgstr "جميع العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "All types"
+msgstr "جميع الأنواع"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_amenity
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__amenity_ids
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_amenity_config
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Amenities"
+msgstr "المرافق"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__amount
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Any"
+msgstr "أي"
+
+#. module: property_rent_sale
+#: model:property.type,name:property_rent_sale.property_type_apartment
+msgid "Apartment"
+msgstr "شقة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__area
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__area
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Area (m²)"
+msgstr "المساحة (م²)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__district
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__district
+msgid "Area / District"
+msgstr "المنطقة / الحي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Area / district"
+msgstr "المنطقة / الحي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Area from (m²)"
+msgstr "المساحة من (م²)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Area to (m²)"
+msgstr "المساحة إلى (م²)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Area, city or street"
+msgstr "المنطقة أو المدينة أو الشارع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Area, district, city or street"
+msgstr "المنطقة أو الحي أو المدينة أو الشارع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_attachment_count
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_attachment_count
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_attachment_count
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_attachment_count
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_attachment_count
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__publish_on
+msgid "Auto publish on"
+msgstr "النشر التلقائي في"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__publish_on
+msgid "Automatically publish the page on the chosen date and time."
+msgstr "نشر الصفحة تلقائياً في التاريخ والوقت المحددين."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__state__available
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Available"
+msgstr "متاح"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__balance_amount
+msgid "Balance"
+msgstr "الرصيد المتبقي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__balance_invoice_id
+msgid "Balance Invoice"
+msgstr "فاتورة الرصيد"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Balance of property sale"
+msgstr "رصيد بيع العقار"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_balcony
+msgid "Balcony"
+msgstr "شرفة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__bathrooms
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Bathrooms"
+msgstr "دورات المياه"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__bedrooms
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Bedrooms"
+msgstr "غرف النوم"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Bedrooms, condition, features, availability..."
+msgstr "عدد غرف النوم والحالة والمميزات والتوفر..."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Beds"
+msgstr "الغرف"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__payment_frequency
+msgid "Billing Frequency"
+msgstr "دورية الفوترة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Billing frequency"
+msgstr "دورية الفوترة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Book a viewing"
+msgstr "احجز معاينة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Brand"
+msgstr "العلامة التجارية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Brand & Footer"
+msgstr "العلامة والتذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__brand_name
+msgid "Brand Name"
+msgstr "اسم العلامة التجارية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Brand name"
+msgstr "اسم العلامة التجارية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Breadcrumb"
+msgstr "مسار التنقل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__commission_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__commission_user_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Broker / Salesperson"
+msgstr "الوسيط / مندوب المبيعات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Browse by property type"
+msgstr "تصفح حسب نوع العقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__intent__buy
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Buy"
+msgstr "شراء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+msgid "Buy for"
+msgstr "اشترِ مقابل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Buy this property"
+msgstr "اشترِ هذا العقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__buyer_id
+msgid "Buyer"
+msgstr "المشتري"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Call"
+msgstr "اتصال"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Call agent"
+msgstr "اتصل بالوكيل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__can_publish
+msgid "Can Publish"
+msgstr "يمكن النشر"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Cancel or reverse the posted invoices before cancelling this sale."
+msgstr "قم بإلغاء أو عكس الفواتير المرحّلة قبل إلغاء عملية البيع هذه."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Cancel request"
+msgstr "إلغاء الطلب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Cancel sale"
+msgstr "إلغاء البيع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Cancel this maintenance request?"
+msgstr "هل تريد إلغاء طلب الصيانة هذا؟"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Cancel this sale? The property reservation will be released."
+msgstr "هل تريد إلغاء عملية البيع هذه؟ سيتم فك حجز العقار."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__state__cancelled
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_sale__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__name
+msgid "Caption"
+msgstr "التعليق"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_ac
+msgid "Central A/C"
+msgstr "تكييف مركزي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Characteristics"
+msgstr "المواصفات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Check the exact location, nearby areas and the neighbourhood before you "
+"visit."
+msgstr "تحقق من الموقع الدقيق والمناطق المجاورة والحي قبل زيارتك."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__city
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__city
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "City"
+msgstr "المدينة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__state__closed
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__state__closed
+msgid "Closed"
+msgstr "مغلق"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+msgid "Collected"
+msgstr "المُحصّل"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_site.py:0
+msgid "Color \"%(field)s\" must be a hex value like #1f4fd8."
+msgstr "يجب أن يكون اللون \"%(field)s\" قيمة سداسية مثل #1f4fd8."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Colors"
+msgstr "الألوان"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Commission"
+msgstr "العمولة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__commission_percent
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__commission_percent
+msgid "Commission (%)"
+msgstr "العمولة (%)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__commission_amount
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__commission_amount
+msgid "Commission Amount"
+msgstr "مبلغ العمولة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__company_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__company_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__company_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__company_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__company_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__company_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "Company"
+msgstr "الشركة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__date_done
+msgid "Completed On"
+msgstr "تاريخ الإكمال"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Confirm the sale before invoicing it."
+msgstr "أكّد عملية البيع قبل إصدار فاتورتها."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__partner_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__name
+msgid "Contact Name"
+msgstr "اسم جهة الاتصال"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Contact Our Team"
+msgstr "تواصل مع فريقنا"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.site_page
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__state__contacted
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__state__contacted
+msgid "Contacted"
+msgstr "تم التواصل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__body
+msgid "Content"
+msgstr "المحتوى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__contract_id
+msgid "Contract"
+msgstr "العقد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__contract_count
+msgid "Contract Count"
+msgstr "عدد العقود"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__name
+msgid "Contract Reference"
+msgstr "رقم العقد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__contract_ids
+msgid "Contracts"
+msgstr "العقود"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__copyright_text
+msgid "Copyright Text"
+msgstr "نص حقوق النشر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__cost
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__country_id
+msgid "Country"
+msgstr "الدولة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Create Invoices"
+msgstr "إنشاء الفواتير"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_contract
+msgid "Create a lease, then start it to generate the rent schedule."
+msgstr "أنشئ عقد إيجار ثم ابدأه لإنشاء جدول الإيجار."
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_site_page
+msgid "Create a page"
+msgstr "أنشئ صفحة"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_inquiry.py:0
+msgid "Created automatically from a website request by %(name)s (%(email)s)."
+msgstr "أُنشئ تلقائياً من طلب عبر الموقع من %(name)s (%(email)s)."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__create_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__create_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__currency_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__currency_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__currency_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__currency_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__currency_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__current_contract_id
+msgid "Current Lease"
+msgstr "عقد الإيجار الحالي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__current_tenant_id
+msgid "Current Tenant"
+msgstr "المستأجر الحالي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__access_url
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__access_url
+msgid "Customer Portal URL"
+msgstr "رابط بوابة العميل"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.actions.client,name:property_rent_sale.action_property_dashboard
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_dashboard
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Describe the problem and the work required..."
+msgstr "صف المشكلة والعمل المطلوب..."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__description
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__description
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Details"
+msgstr "التفاصيل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_form
+msgid "Details about the property..."
+msgstr "تفاصيل عن العقار..."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__device
+msgid "Device"
+msgstr "الجهاز"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__whatsapp
+msgid "Digits with country code, e.g. 966500000000"
+msgstr "أرقام مع رمز الدولة، مثال: 966500000000"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_seed__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__display_name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__state__done
+msgid "Done"
+msgstr "تم"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__deposit_amount
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Down Payment"
+msgstr "الدفعة المقدمة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__deposit_invoice_id
+msgid "Down Payment Invoice"
+msgstr "فاتورة الدفعة المقدمة"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Down payment"
+msgstr "دفعة مقدمة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Down payment (%)"
+msgstr "الدفعة المقدمة (%)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__state__draft
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_sale__state__draft
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__contract_id
+msgid "Draft Lease"
+msgstr "عقد إيجار مسودة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__sale_id
+msgid "Draft Sale"
+msgstr "عملية بيع مسودة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_search
+msgid "Due Month"
+msgstr "شهر الاستحقاق"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_search
+msgid "Due Today or Earlier"
+msgstr "مستحق اليوم أو قبله"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Due date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_api_token_token_hash_unique
+msgid "Duplicate token."
+msgstr "رمز مكرر."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_site_page_slug_unique
+msgid "Each page needs a unique address (slug)."
+msgstr "يحتاج كل صفحة إلى عنوان فريد (معرّف)."
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_elevator
+msgid "Elevator"
+msgstr "مصعد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__email
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__email
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__email
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Email address"
+msgstr "البريد الإلكتروني"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Email agent"
+msgstr "راسل الوكيل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__end_date
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Ending Soon"
+msgstr "ينتهي قريباً"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_inquiry
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_inquiries
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_list
+msgid "Enquiries"
+msgstr "الاستفسارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_inquiry
+msgid "Enquiries sent through the website appear here."
+msgstr "تظهر هنا الاستفسارات المُرسلة عبر الموقع."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_form
+msgid "Enquiry"
+msgstr "استفسار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_form
+msgid "Enquiry message"
+msgstr "نص الاستفسار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Every property is reviewed before it goes live, with real photos and "
+"accurate details."
+msgstr "تتم مراجعة كل عقار قبل نشره، مع صور حقيقية وتفاصيل دقيقة."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Everything an owner, landlord or tenant needs, in one place."
+msgstr "كل ما يحتاجه المالك والمؤجر والمستأجر، في مكان واحد."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Exceptional Properties. Smarter Management."
+msgstr "عقارات استثنائية. إدارة أذكى."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__expected_price
+msgid "Expected Price"
+msgstr "السعر المتوقع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Expected price"
+msgstr "السعر المتوقع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__state__expired
+msgid "Expired"
+msgstr "منتهي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__expires_at
+msgid "Expires At"
+msgstr "تنتهي في"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "Explore"
+msgstr "استكشف"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Explore Properties"
+msgstr "استكشف العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Explore neighbourhoods with the most listings."
+msgstr "استكشف الأحياء ذات أكبر عدد من العقارات."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "Facebook"
+msgstr "فيسبوك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__facebook_url
+msgid "Facebook URL"
+msgstr "رابط فيسبوك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__family
+msgid "Family"
+msgstr "العائلة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__is_featured
+msgid "Featured on Homepage"
+msgstr "مميز في الصفحة الرئيسية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Featured placement"
+msgstr "ظهور مميز"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Featured properties"
+msgstr "عقارات مميزة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Features &amp; amenities"
+msgstr "المميزات والخدمات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__floor
+msgid "Floor"
+msgstr "الطابق"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_follower_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_follower_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_follower_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_follower_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_follower_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_partner_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_partner_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_partner_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_partner_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_partner_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Footer"
+msgstr "التذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__footer_bg_color
+msgid "Footer Background"
+msgstr "خلفية التذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__footer_about
+msgid "Footer Description"
+msgstr "وصف التذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__footer_link_color
+msgid "Footer Link"
+msgstr "رابط التذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__footer_text_color
+msgid "Footer Text"
+msgstr "نص التذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_site_link__location__footer_company
+msgid "Footer: Company"
+msgstr "التذييل: الشركة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_site_link__location__footer_explore
+msgid "Footer: Explore"
+msgstr "التذييل: استكشف"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_site_link__location__footer_legal
+msgid "Footer: Legal"
+msgstr "التذييل: قانوني"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__purpose__rent
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__usage__rent
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "For Rent"
+msgstr "للإيجار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__purpose__sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__usage__sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "For Sale"
+msgstr "للبيع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "For rent"
+msgstr "للإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "For sale"
+msgstr "للبيع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__furnished__furnished
+#: model:property.amenity,name:property_rent_sale.property_amenity_furnished
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Furnished"
+msgstr "مفروش"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__furnished
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Furnishing"
+msgstr "التأثيث"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_ids
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Gallery"
+msgstr "معرض الصور"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_garden
+msgid "Garden"
+msgstr "حديقة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Grid view"
+msgstr "عرض الشبكة"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_gym
+msgid "Gym"
+msgstr "صالة رياضية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Hand-picked listings from our agents."
+msgstr "عقارات مختارة بعناية من وكلائنا."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__has_message
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__has_message
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__has_message
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__has_message
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__has_message
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__has_message
+msgid "Has Message"
+msgstr "يوجد رسالة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Header"
+msgstr "الرأس"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__header_bg_color
+msgid "Header Background"
+msgstr "خلفية الرأس"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__header_text_color
+msgid "Header Text"
+msgstr "نص الرأس"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_site_link
+msgid ""
+"Header links appear in the top menu. Footer links appear in the footer "
+"columns."
+msgstr "تظهر روابط الرأس في القائمة العلوية، وتظهر روابط التذييل في أعمدة التذييل."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_site_link__location__header
+msgid "Header menu"
+msgstr "قائمة الرأس"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__navy_color
+msgid "Hero Dark Color"
+msgstr "لون الواجهة الداكن"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__priority__2
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "High"
+msgstr "مرتفع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Home"
+msgstr "الرئيسية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "I want to"
+msgstr "أريد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_seed__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_exception_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_exception_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_exception_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_exception_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_exception_icon
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__activity_exception_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__activity_exception_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__activity_exception_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__activity_exception_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__activity_exception_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة تشير إلى نشاط استثنائي."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__message_needaction
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__message_needaction
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__message_needaction
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__message_needaction
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__message_needaction
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "عند التحديد، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__message_has_sms_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__message_has_sms_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__message_has_sms_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__message_has_sms_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__message_has_sms_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__message_has_error
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "عند التحديد، توجد رسائل بها خطأ في الإرسال."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_1920
+msgid "Image"
+msgstr "الصورة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_1024
+msgid "Image 1024"
+msgstr "الصورة 1024"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_128
+msgid "Image 128"
+msgstr "الصورة 128"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_256
+msgid "Image 256"
+msgstr "الصورة 256"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__image_512
+msgid "Image 512"
+msgstr "الصورة 512"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__state__in_progress
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Info"
+msgstr "معلومات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__inquiry_count
+msgid "Inquiry Count"
+msgstr "عدد الطلبات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "Instagram"
+msgstr "إنستغرام"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__instagram_url
+msgid "Instagram URL"
+msgstr "رابط إنستغرام"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Interest rate (%)"
+msgstr "نسبة الفائدة (%)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__intent
+msgid "Interested In"
+msgstr "مهتم بـ"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_link__url
+msgid "Internal path such as /properties, or a full https:// address."
+msgstr "مسار داخلي مثل /properties، أو عنوان https:// كامل."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__invoice_id
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__invoice_count
+msgid "Invoice Count"
+msgstr "عدد الفواتير"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_rent_schedule__state__invoiced
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_sale__state__invoiced
+msgid "Invoiced"
+msgstr "تمت الفوترة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Invoiced (awaiting payment)"
+msgstr "تمت الفوترة (بانتظار الدفع)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Invoices created."
+msgstr "تم إنشاء الفواتير."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Invoices not yet paid"
+msgstr "فواتير لم تُدفع بعد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_is_follower
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_is_follower
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_is_follower
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_is_follower
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_is_follower
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__is_published
+msgid "Is Published"
+msgstr "منشور"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Just added to the market."
+msgstr "أضيفت حديثاً إلى السوق."
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_playground
+msgid "Kids Play Area"
+msgstr "منطقة ألعاب الأطفال"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__name
+msgid "Label"
+msgstr "التسمية"
+
+#. module: property_rent_sale
+#: model:property.type,name:property_rent_sale.property_type_land
+msgid "Land"
+msgstr "أرض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__landlord_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Landlord"
+msgstr "المالك (المؤجر)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Largest area"
+msgstr "الأكبر مساحة"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Last 12 months"
+msgstr "آخر 12 شهراً"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__write_uid
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__write_date
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Latest listings"
+msgstr "أحدث العقارات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__latitude
+msgid "Latitude"
+msgstr "خط العرض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__contract_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+msgid "Lease"
+msgstr "عقد الإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Lease Agreement"
+msgstr "عقد الإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_pivot
+msgid "Lease Analysis"
+msgstr "تحليل عقود الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.actions.report,name:property_rent_sale.action_report_property_contract
+#: model:ir.model,name:property_rent_sale.model_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Lease Contract"
+msgstr "عقد إيجار"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_list
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Lease Contracts"
+msgstr "عقود الإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Lease contracts, rent schedules, automatic invoices and renewal reminders."
+msgstr "عقود إيجار وجداول دفع وفواتير تلقائية وتذكيرات بالتجديد."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Lease expired."
+msgstr "انتهى عقد الإيجار."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Lease expiring soon: renew or terminate"
+msgstr "عقد إيجار ينتهي قريباً: جدّده أو أنهِه"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Lease started. %s rent schedule lines generated."
+msgstr "بدأ عقد الإيجار. تم إنشاء %s بنداً في جدول الإيجار."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Lease terminated on %s."
+msgstr "تم إنهاء عقد الإيجار في %s."
+
+#. module: property_rent_sale
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_contracts
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Leases"
+msgstr "عقود الإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "Legal"
+msgstr "قانوني"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "LinkedIn"
+msgstr "لينكدإن"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__linkedin_url
+msgid "LinkedIn URL"
+msgstr "رابط لينكدإن"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_link_list
+msgid "Links"
+msgstr "الروابط"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "List view"
+msgstr "عرض القائمة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "List your property"
+msgstr "أضف عقارك"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "List your property with us"
+msgstr "أضف عقارك معنا"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__state__listed
+msgid "Listed"
+msgstr "منشور"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__listed_date
+msgid "Listed On"
+msgstr "تاريخ النشر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__agent_id
+msgid "Listing Agent"
+msgstr "الوكيل المسؤول"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_form
+msgid "Listing Request"
+msgstr "طلب إدراج"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_listing_request
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_list
+msgid "Listing Requests"
+msgstr "طلبات الإدراج"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Listing agent"
+msgstr "الوكيل المسؤول"
+
+#. module: property_rent_sale
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_listing_requests
+msgid "Listing requests"
+msgstr "طلبات الإدراج"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Loan term (years)"
+msgstr "مدة القرض (سنوات)"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Local experts who can answer your questions."
+msgstr "خبراء محليون يجيبون على أسئلتك."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__location
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Location"
+msgstr "الموقع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Location or keyword"
+msgstr "الموقع أو كلمة بحث"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_maintenance
+msgid "Log repairs and service visits, assign a vendor and track the cost."
+msgstr "سجّل الإصلاحات وزيارات الصيانة، وعيّن مورداً وتابع التكلفة."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__longitude
+msgid "Longitude"
+msgstr "خط الطول"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__priority__0
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Low"
+msgstr "منخفض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_page__slug
+msgid "Lowercase letters, digits and hyphens. The page is shown at /p/<slug>."
+msgstr "أحرف إنجليزية صغيرة وأرقام وشرطات. تظهر الصفحة على /p/<slug>."
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_maid
+msgid "Maid Room"
+msgstr "غرفة خادمة"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_maintenance
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__maintenance_ids
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_maintenance
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Maintenance"
+msgstr "الصيانة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__maintenance_count
+msgid "Maintenance Count"
+msgstr "عدد طلبات الصيانة"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_maintenance
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Maintenance Request"
+msgstr "طلب صيانة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_list
+msgid "Maintenance Requests"
+msgstr "طلبات الصيانة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+msgid "Maintenance requests"
+msgstr "طلبات الصيانة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Make Available"
+msgstr "اجعله متاحاً"
+
+#. module: property_rent_sale
+#: model:res.groups,name:property_rent_sale.group_property_manager
+msgid "Manager"
+msgstr "المدير"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__source__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_form
+msgid "Mark Contacted"
+msgstr "تحديد كـ تم التواصل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Mark Done"
+msgstr "تحديد كمكتمل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_form
+msgid "Mark Listed"
+msgstr "تحديد كمنشور"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Mark Unavailable"
+msgstr "تحديد كغير متاح"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Mark as Sold"
+msgstr "تحديد كمُباع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__activity_type_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__activity_type_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__activity_type_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__activity_type_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__activity_type_icon
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "أيقونة Material Symbols مثل checklist"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Max price"
+msgstr "أعلى سعر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Meet our agents"
+msgstr "تعرّف على وكلائنا"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__menu_id
+msgid "Menu"
+msgstr "القائمة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_has_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_has_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_has_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_has_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_has_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_ids
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Min price"
+msgstr "أدنى سعر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__source__app
+msgid "Mobile App"
+msgstr "تطبيق الجوال"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__payment_frequency__monthly
+msgid "Monthly"
+msgstr "شهري"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__rent_price
+msgid "Monthly Rent"
+msgstr "الإيجار الشهري"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Monthly rent"
+msgstr "الإيجار الشهري"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__intent__info
+msgid "More Information"
+msgstr "مزيد من المعلومات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "More filters"
+msgstr "فلاتر أكثر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Mortgage calculator"
+msgstr "حاسبة الرهن العقاري"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__my_activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__my_activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__my_activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__my_activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__my_activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "موعد نشاطي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+msgid "My Leases"
+msgstr "عقود إيجاري"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+msgid "My maintenance requests"
+msgstr "طلبات الصيانة الخاصة بي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__name
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_site_link
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_site_links
+msgid "Navigation & Footer Links"
+msgstr "روابط التنقل والتذييل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__state__new
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_listing_request__state__new
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__state__new
+msgid "New"
+msgstr "جديد"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_inquiry.py:0
+msgid "New %(kind)s request from %(name)s. Draft %(ref)s created."
+msgstr "طلب %(kind)s جديد من %(name)s. أُنشئت المسودة %(ref)s."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "New or in progress"
+msgstr "جديد أو قيد التنفيذ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Newest first"
+msgstr "الأحدث أولاً"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_date_deadline
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "موعد النشاط التالي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_summary
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_summary
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_summary
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_summary
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_summary
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_type_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_type_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_type_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_type_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_type_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: property_rent_sale
+#: model:res.groups.privilege,placeholder:property_rent_sale.res_groups_privilege_property
+msgid "No"
+msgstr "لا"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_inquiry
+msgid "No enquiries yet"
+msgstr "لا توجد استفسارات بعد"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_contract
+msgid "No lease contracts yet"
+msgstr "لا توجد عقود إيجار بعد"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_listing_request
+msgid "No listing requests yet"
+msgstr "لا توجد طلبات إدراج بعد"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "No listings yet. Check back soon."
+msgstr "لا توجد عقارات بعد. تابعنا قريباً."
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_maintenance
+msgid "No maintenance requests"
+msgstr "لا توجد طلبات صيانة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "No properties match your search"
+msgstr "لا توجد عقارات تطابق بحثك"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "No properties yet."
+msgstr "لا توجد عقارات بعد."
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_sale
+msgid "No property sales yet"
+msgstr "لا توجد عمليات بيع عقارات بعد"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "No recent activity."
+msgstr "لا يوجد نشاط حديث."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "No rentable units"
+msgstr "لا توجد وحدات للإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+msgid "No requests for this lease."
+msgstr "لا توجد طلبات لهذا العقد."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__priority__1
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Normal"
+msgstr "عادي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_rent_schedule__state__pending
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_search
+msgid "Not Invoiced"
+msgstr "غير مفوترة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_needaction_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_needaction_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_needaction_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_needaction_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_needaction_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_has_error_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_has_error_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_has_error_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_has_error_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_has_error_counter
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__message_needaction_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__message_needaction_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__message_needaction_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__message_needaction_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__message_needaction_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__message_has_error_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__message_has_error_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__message_has_error_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__message_has_error_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__message_has_error_counter
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Occupancy"
+msgstr "الإشغال"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Occupancy rate"
+msgstr "نسبة الإشغال"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Offer"
+msgstr "العرض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__usage
+msgid "Offered For"
+msgstr "معروض لـ"
+
+#. module: property_rent_sale
+#: model:property.type,name:property_rent_sale.property_type_office
+msgid "Office"
+msgstr "مكتب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Oldest first"
+msgstr "الأقدم أولاً"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "One expert manages your listing from photos to the final contract."
+msgstr "خبير واحد يدير إعلانك من الصور حتى العقد النهائي."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Only draft contracts can be started."
+msgstr "لا يمكن بدء إلا العقود في حالة المسودة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Only draft or cancelled sales can be deleted."
+msgstr "لا يمكن حذف إلا عمليات البيع في حالة المسودة أو الملغاة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Only draft or terminated lease contracts can be deleted."
+msgstr "لا يمكن حذف إلا عقود الإيجار في حالة المسودة أو المنهاة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Only draft sales can be confirmed."
+msgstr "لا يمكن تأكيد إلا عمليات البيع في حالة المسودة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Only invoiced sales can be completed."
+msgstr "لا يمكن إكمال إلا عمليات البيع التي تمت فوترتها."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_maintenance.py:0
+msgid "Only new requests can be started."
+msgstr "لا يمكن بدء إلا الطلبات الجديدة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Only running leases can be terminated."
+msgstr "لا يمكن إنهاء إلا عقود الإيجار السارية."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Only running or expired leases can be renewed."
+msgstr "لا يمكن تجديد إلا عقود الإيجار السارية أو المنتهية."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+msgid "Open"
+msgstr "مفتوح"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__open_in_new_tab
+msgid "Open in new tab"
+msgstr "فتح في تبويب جديد"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Open maintenance"
+msgstr "صيانة مفتوحة"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Other"
+msgstr "أخرى"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Our services"
+msgstr "خدماتنا"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Outstanding rent"
+msgstr "الإيجار المستحق"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_rent_schedule__state__overdue
+msgid "Overdue"
+msgstr "متأخر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Own a property? List it with us."
+msgstr "تملك عقاراً؟ أضفه معنا."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Owner"
+msgstr "المالك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__owner_id
+msgid "Owner / Landlord"
+msgstr "المالك / المؤجر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__name
+msgid "Owner Name"
+msgstr "اسم المالك"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_listing_request
+msgid "Owners who want to list a property on the website send requests here."
+msgstr "يرسل الملاك الذين يرغبون في إدراج عقاراتهم على الموقع طلباتهم هنا."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__name
+msgid "Page Title"
+msgstr "عنوان الصفحة"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_site_page
+msgid ""
+"Pages such as About us, Contact or Privacy Policy appear at "
+"/p/&lt;address&gt;."
+msgstr "تظهر صفحات مثل من نحن وتواصل معنا وسياسة الخصوصية على /p/&lt;العنوان&gt;."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_rent_schedule__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__amount_paid
+msgid "Paid So Far"
+msgstr "المدفوع حتى الآن"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_parking
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Parking"
+msgstr "موقف سيارات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__parking
+msgid "Parking Spaces"
+msgstr "مواقف السيارات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__deposit_amount
+msgid "Partial payment due up front. The balance is invoiced separately."
+msgstr "دفعة جزئية مستحقة مقدماً. يُفوتر الرصيد المتبقي بشكل منفصل."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Parties & Property"
+msgstr "الأطراف والعقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__partner_id
+msgid "Partner"
+msgstr "جهة الاتصال"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__payment_state
+msgid "Payment Status"
+msgstr "حالة الدفع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Period"
+msgstr "الفترة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__period_start
+msgid "Period From"
+msgstr "الفترة من"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__period_months
+msgid "Period Months"
+msgstr "أشهر الفترة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__period_end
+msgid "Period To"
+msgstr "الفترة إلى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__phone
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__phone
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__phone
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Phone (optional)"
+msgstr "الهاتف (اختياري)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__image
+msgid "Photo"
+msgstr "الصورة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Pick a category and see what is available now."
+msgstr "اختر فئة وشاهد ما هو متاح الآن."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Plan your purchase"
+msgstr "خطط لشرائك"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Please describe the issue in the subject line."
+msgstr "يرجى وصف المشكلة في حقل الموضوع."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Please enter your name and a valid email address."
+msgstr "يرجى إدخال اسمك وبريد إلكتروني صالح."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Popular areas"
+msgstr "أشهر المناطق"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__access_url
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__access_url
+msgid "Portal Access URL"
+msgstr "رابط الوصول للبوابة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__preferred_date
+msgid "Preferred Viewing Date"
+msgstr "موعد المعاينة المفضل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Preferred viewing date"
+msgstr "موعد المعاينة المفضل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Price & Partial Payment"
+msgstr "السعر والدفع الجزئي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Price: high to low"
+msgstr "السعر: من الأعلى إلى الأقل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Price: low to high"
+msgstr "السعر: من الأقل إلى الأعلى"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Pricing"
+msgstr "التسعير"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__primary_color
+msgid "Primary Color"
+msgstr "اللون الأساسي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__priority
+msgid "Priority"
+msgstr "الأولوية"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_property
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_properties
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_list
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Properties"
+msgstr "العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Properties for rent"
+msgstr "عقارات للإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Properties for sale"
+msgstr "عقارات للبيع"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.model,name:property_rent_sale.model_property_property
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_favorite__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__property_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__property_id
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_root
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_search
+msgid "Property"
+msgstr "العقار"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Property %(prop)s already has a running lease overlapping these dates."
+msgstr "العقار %(prop)s لديه عقد إيجار ساري يتداخل مع هذه التواريخ."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Property %s is not available for sale."
+msgstr "العقار %s غير متاح للبيع."
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_api_token
+msgid "Property API Token"
+msgstr "رمز واجهة برمجة العقارات"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_amenity
+msgid "Property Amenity"
+msgstr "مرفق العقار"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_inquiry
+msgid "Property Enquiry"
+msgstr "استفسار عن عقار"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_listing_request
+msgid "Property Listing Request"
+msgstr "طلب إدراج عقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__manager_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__manager_id
+msgid "Property Manager"
+msgstr "مدير العقار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__name
+msgid "Property Name"
+msgstr "اسم العقار"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_image
+msgid "Property Photo"
+msgstr "صورة العقار"
+
+#. module: property_rent_sale
+#: model:product.template,name:property_rent_sale.product_property_rent_product_template
+msgid "Property Rent"
+msgstr "إيجار عقار"
+
+#. module: property_rent_sale
+#: model:ir.module.module,shortdesc:base.module_property_rent_sale
+#: model:res.groups.privilege,name:property_rent_sale.res_groups_privilege_property
+msgid "Property Rent & Sale"
+msgstr "إيجار وبيع العقارات"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_sale
+#: model:product.template,name:property_rent_sale.product_property_sale_product_template
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Property Sale"
+msgstr "بيع عقار"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_list
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Property Sales"
+msgstr "مبيعات العقارات"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_type
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__type_id
+msgid "Property Type"
+msgstr "نوع العقار"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_type
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_type_config
+msgid "Property Types"
+msgstr "أنواع العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Property sales"
+msgstr "بيع العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Property type"
+msgstr "نوع العقار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Property:"
+msgstr "العقار:"
+
+#. module: property_rent_sale
+#: model:ir.actions.server,name:property_rent_sale.ir_cron_property_expire_contracts_ir_actions_server
+msgid "Property: expire finished leases"
+msgstr "العقارات: إنهاء عقود الإيجار المنتهية"
+
+#. module: property_rent_sale
+#: model:ir.actions.server,name:property_rent_sale.ir_cron_property_rent_invoices_ir_actions_server
+msgid "Property: generate rent invoices"
+msgstr "العقارات: إنشاء فواتير الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.actions.server,name:property_rent_sale.ir_cron_property_renewal_reminders_ir_actions_server
+msgid "Property: lease renewal reminders"
+msgstr "العقارات: تذكيرات تجديد عقود الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.actions.server,name:property_rent_sale.ir_cron_property_purge_api_tokens_ir_actions_server
+msgid "Property: purge expired API tokens"
+msgstr "العقارات: حذف رموز الواجهة المنتهية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Published"
+msgstr "منشور"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__published_date
+msgid "Published date"
+msgstr "تاريخ النشر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__purpose
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Purpose"
+msgstr "الغرض"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__payment_frequency__quarterly
+msgid "Quarterly"
+msgstr "ربع سنوي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Reach thousands of qualified renters and buyers. Tell us about your property"
+" and we will get in touch."
+msgstr "تواصل مع آلاف المستأجرين والمشترين المؤهلين. أخبرنا عن عقارك وسنتواصل معك."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_list
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_listing_request_list
+msgid "Received"
+msgstr "تاريخ الاستلام"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Recent activity"
+msgstr "النشاط الأخير"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__ref
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__ref
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__name
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_api_token__kind__refresh
+msgid "Refresh"
+msgstr "تجديد"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_property
+msgid "Register flats, villas, offices, shops or land you rent out or sell."
+msgstr "سجّل الشقق والفلل والمكاتب والمحلات والأراضي التي تؤجرها أو تبيعها."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Renew"
+msgstr "تجديد"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Renewed as %s."
+msgstr "تم التجديد كـ %s."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__intent__rent
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Rent"
+msgstr "الإيجار"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+msgid "Rent / month"
+msgstr "الإيجار / شهر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_pivot
+msgid "Rent Income"
+msgstr "دخل الإيجارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Rent Invoices"
+msgstr "فواتير الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_rent_schedule
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__schedule_ids
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_list
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_search
+msgid "Rent Schedule"
+msgstr "جدول الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_rent_schedule
+msgid "Rent Schedule Line"
+msgstr "بند جدول الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.module.module,summary:base.module_property_rent_sale
+msgid ""
+"Rent and sell property: leases, invoices, sales, maintenance and a public "
+"website."
+msgstr "تأجير العقارات وبيعها: عقود وفواتير ومبيعات وصيانة وموقع عام."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+msgid "Rent due"
+msgstr "الإيجار المستحق للشهر"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "Rent from %(start)s to %(end)s"
+msgstr "إيجار من %(start)s إلى %(end)s"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__usage__both
+msgid "Rent or Sale"
+msgstr "إيجار أو بيع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_search_bar
+msgid "Rent or buy"
+msgstr "إيجار أو شراء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Rent out my property"
+msgstr "أريد تأجير عقاري"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__rent_amount
+msgid "Rent per Month"
+msgstr "الإيجار الشهري"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Rent per month"
+msgstr "الإيجار الشهري"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+msgid "Rent schedule"
+msgstr "جدول الإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Rent this property"
+msgstr "استأجر هذا العقار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_kanban
+msgid "Rent:"
+msgstr "الإيجار:"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Rental management"
+msgstr "إدارة الإيجارات"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__state__rented
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Rented"
+msgstr "مؤجر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Reopen"
+msgstr "إعادة فتح"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Report a maintenance issue"
+msgstr "الإبلاغ عن مشكلة صيانة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Request"
+msgstr "الطلب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+msgid "Requested"
+msgstr "تاريخ الطلب"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__partner_id
+msgid "Requested By"
+msgstr "طُلب بواسطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__date_request
+msgid "Requested On"
+msgstr "تاريخ الطلب"
+
+#. module: property_rent_sale
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_requests
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Requests"
+msgstr "الطلبات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Reservations, down payments, balance invoicing and commission tracking."
+msgstr "الحجوزات والدفعات المقدمة وفوترة الرصيد ومتابعة العمولات."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Reserve"
+msgstr "حجز"
+
+#. module: property_rent_sale
+#: model_terms:ir.actions.act_window,help:property_rent_sale.action_property_sale
+msgid ""
+"Reserve a property for a buyer, take a down payment, then invoice the "
+"balance."
+msgstr "احجز عقاراً لمشترٍ، واستلم دفعة مقدمة، ثم أصدر فاتورة الرصيد المتبقي."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__state__reserved
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_sale__state__confirmed
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Reserved"
+msgstr "محجوز"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Reset all filters"
+msgstr "إعادة ضبط جميع الفلاتر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى المسودة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__activity_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__activity_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__activity_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__activity_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__activity_user_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_inquiry.py:0
+msgid "Review draft lease %s"
+msgstr "راجع عقد الإيجار المسودة %s"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_inquiry.py:0
+msgid "Review draft sale %s"
+msgstr "راجع عملية البيع المسودة %s"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__revoked
+msgid "Revoked"
+msgstr "ملغى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__state__running
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Running"
+msgstr "ساري"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Running leases. Sort by End Date to see the nearest expiries."
+msgstr "عقود الإيجار السارية. رتّب حسب تاريخ الانتهاء لرؤية أقرب مواعيد الانتهاء."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__message_has_sms_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__message_has_sms_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__message_has_sms_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__message_has_sms_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__message_has_sms_error
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في إرسال الرسائل النصية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Sale"
+msgstr "البيع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__sale_color
+msgid "Sale Color"
+msgstr "لون البيع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__sale_count
+msgid "Sale Count"
+msgstr "عدد عمليات البيع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__date
+msgid "Sale Date"
+msgstr "تاريخ البيع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__sale_price
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__sale_price
+msgid "Sale Price"
+msgstr "سعر البيع"
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Sale cancelled."
+msgstr "تم إلغاء عملية البيع."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Sale completed. Property marked as sold."
+msgstr "اكتملت عملية البيع. تم تحديد العقار كمُباع."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "Sale reserved for %s."
+msgstr "تم حجز عملية البيع لـ %s."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_kanban
+msgid "Sale:"
+msgstr "البيع:"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__sale_ids
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_sales
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Sales"
+msgstr "المبيعات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_pivot
+msgid "Sales & Commissions"
+msgstr "المبيعات والعمولات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+msgid "Save"
+msgstr "حفظ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Save to favourites"
+msgstr "حفظ في المفضلة"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_favorite
+msgid "Saved Property"
+msgstr "عقار محفوظ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_inquiry_form
+msgid "Schedule Viewing"
+msgstr "جدولة معاينة"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_sea
+msgid "Sea View"
+msgstr "إطلالة على البحر"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__meta_description
+msgid "Search Description"
+msgstr "وصف محركات البحث"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Secure enquiries"
+msgstr "استفسارات آمنة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__deposit_amount
+msgid "Security Deposit"
+msgstr "وديعة الضمان"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__deposit_months
+msgid "Security Deposit (months of rent)"
+msgstr "وديعة الضمان (بعدد أشهر الإيجار)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__access_token
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__access_token
+msgid "Security Token"
+msgstr "الرمز الأمني"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Security deposit"
+msgstr "وديعة الضمان"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "See it on the map"
+msgstr "شاهده على الخريطة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Select type"
+msgstr "اختر النوع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Sell my property"
+msgstr "أريد بيع عقاري"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__furnished__semi
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Semi-furnished"
+msgstr "مفروش جزئياً"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Send listing request"
+msgstr "إرسال طلب الإدراج"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Send request"
+msgstr "أرسل الطلب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Send your request"
+msgstr "أرسل طلبك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_amenity__sequence
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_image__sequence
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__sequence
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__sequence
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__sequence
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_type__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: property_rent_sale
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_config
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Share your property with photos, pricing and a dedicated agent who manages "
+"enquiries."
+msgstr "اعرض عقارك بالصور والسعر ومع وكيل مخصص يدير الاستفسارات."
+
+#. module: property_rent_sale
+#: model:property.type,name:property_rent_sale.property_type_shop
+msgid "Shop"
+msgstr "محل تجاري"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Show all properties"
+msgstr "عرض جميع العقارات"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_page__show_contact
+msgid "Show contact details below content"
+msgstr "عرض بيانات التواصل أسفل المحتوى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__show_contact_in_footer
+msgid "Show contact details in footer"
+msgstr "عرض بيانات التواصل في التذييل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Show on map"
+msgstr "عرض على الخريطة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__copyright_text
+msgid "Shown at the bottom of the footer. The year is added automatically."
+msgstr "يظهر أسفل التذييل. تُضاف السنة تلقائياً."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_site_setting__brand_name
+msgid ""
+"Shown in the footer and greetings. Leave empty to use the company name."
+msgstr "يظهر في التذييل والتحيات. اتركه فارغاً لاستخدام اسم الشركة."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Similar properties"
+msgstr "عقارات مشابهة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Smallest area"
+msgstr "الأصغر مساحة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Social Media"
+msgstr "وسائل التواصل"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__state__sold
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_sale__state__done
+msgid "Sold"
+msgstr "مُباع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Sort by"
+msgstr "ترتيب حسب"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__source
+msgid "Source"
+msgstr "المصدر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Start"
+msgstr "بدء"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__start_date
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Start Lease"
+msgstr "بدء عقد الإيجار"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_inquiry__state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_listing_request__state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__state
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_sale__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__state
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__street
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Street"
+msgstr "الشارع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__street2
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Street 2"
+msgstr "الشارع 2"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__name
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+msgid "Subject"
+msgstr "الموضوع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Submit request"
+msgstr "إرسال الطلب"
+
+#. module: property_rent_sale
+#: model:property.amenity,name:property_rent_sale.property_amenity_pool
+msgid "Swimming Pool"
+msgstr "مسبح"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__tagline
+msgid "Tagline"
+msgstr "الشعار النصي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Tell us a little about what you need..."
+msgstr "أخبرنا قليلاً عما تحتاجه..."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid ""
+"Tell us about your property. Our team will review it and contact you within "
+"two working days."
+msgstr "أخبرنا عن عقارك. سيراجعه فريقنا ويتواصل معك خلال يومي عمل."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__tenant_id
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_rent_schedule__tenant_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_search
+msgid "Tenant"
+msgstr "المستأجر"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Tenants report issues online. Requests are assigned to vendors and tracked "
+"to completion."
+msgstr "يبلغ المستأجرون عن المشكلات عبر الإنترنت، وتُسند الطلبات إلى المورّدين وتُتابع حتى الإنجاز."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Term"
+msgstr "المدة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Terminate"
+msgstr "إنهاء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Terminate this lease? Uninvoiced future rent will be removed."
+msgstr "هل تريد إنهاء عقد الإيجار هذا؟ سيتم حذف الإيجارات المستقبلية غير المفوترة."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__state__terminated
+msgid "Terminated"
+msgstr "مُنهى"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__termination_date
+msgid "Terminated On"
+msgstr "تاريخ الإنهاء"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "Terms"
+msgstr "الشروط"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__notes
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+msgid "Terms & Notes"
+msgstr "الشروط والملاحظات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_sale_form
+msgid "Terms, financing details, notes..."
+msgstr "الشروط وتفاصيل التمويل والملاحظات..."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Thank you. Our team will contact you shortly about this property."
+msgstr "شكراً لك. سيتواصل معك فريقنا قريباً بخصوص هذا العقار."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Thank you. We received your request and will contact you shortly."
+msgstr "شكراً لك. استلمنا طلبك وسنتواصل معك قريباً."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_site.py:0
+msgid ""
+"The address may only contain lowercase letters, digits and single hyphens."
+msgstr "يمكن أن يحتوي العنوان على أحرف إنجليزية صغيرة وأرقام وشرطة واحدة بين الكلمات فقط."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_property_area_positive
+msgid "The area cannot be negative."
+msgstr "لا يمكن أن تكون المساحة سالبة."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_maintenance_cost_positive
+msgid "The cost cannot be negative."
+msgstr "لا يمكن أن تكون التكلفة سالبة."
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+msgid "The dashboard could not be loaded. Please refresh the page."
+msgstr "تعذّر تحميل لوحة التحكم. يرجى تحديث الصفحة."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_sale_deposit_positive
+msgid "The deposit cannot be negative."
+msgstr "لا يمكن أن تكون الوديعة سالبة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "The down payment cannot exceed the sale price."
+msgstr "لا يمكن أن تتجاوز الدفعة المقدمة سعر البيع."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_contract.py:0
+msgid "The end date must be after the start date."
+msgstr "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__website_absolute_url
+msgid "The full absolute URL to access the document through the website."
+msgstr "الرابط الكامل المطلق للوصول إلى المستند عبر الموقع."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__website_url
+msgid "The full relative URL to access the document through the website."
+msgstr "الرابط النسبي الكامل للوصول إلى المستند عبر الموقع."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_sale.py:0
+msgid "The full sale price has not been paid yet. Outstanding: %s"
+msgstr "لم يتم دفع سعر البيع الكامل بعد. المبلغ المستحق: %s"
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_contract_end_after_start
+msgid "The lease end date must be after its start date."
+msgstr "يجب أن يكون تاريخ انتهاء عقد الإيجار بعد تاريخ بدئه."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_property_rent_price_positive
+msgid "The monthly rent cannot be negative."
+msgstr "لا يمكن أن يكون الإيجار الشهري سالباً."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_contract_rent_positive
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_rent_schedule_amount_positive
+msgid "The rent amount cannot be negative."
+msgstr "لا يمكن أن يكون مبلغ الإيجار سالباً."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_property_sale_price_positive
+msgid "The sale price cannot be negative."
+msgstr "لا يمكن أن يكون سعر البيع سالباً."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_sale_sale_price_positive
+msgid "The sale price must be greater than zero."
+msgstr "يجب أن يكون سعر البيع أكبر من صفر."
+
+#. module: property_rent_sale
+#: model:ir.model.constraint,message:property_rent_sale.constraint_property_favorite_partner_property_unique
+msgid "This property is already in favourites."
+msgstr "هذا العقار موجود بالفعل في المفضلة."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/models/property_maintenance.py:0
+msgid "This request is already closed."
+msgstr "هذا الطلب مغلق بالفعل."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__token_hash
+msgid "Token Hash"
+msgstr "بصمة الرمز"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Top listings appear on the home page and in area search results."
+msgstr "تظهر أفضل العقارات في الصفحة الرئيسية ونتائج البحث حسب المنطقة."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_contract_form
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_rent_schedule_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_contract__total_rent
+msgid "Total Contract Value"
+msgstr "إجمالي قيمة العقد"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Try a wider price range or remove a filter."
+msgstr "جرّب نطاق سعر أوسع أو أزل أحد الفلاتر."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__type_id
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,help:property_rent_sale.field_property_contract__activity_exception_decoration
+#: model:ir.model.fields,help:property_rent_sale.field_property_inquiry__activity_exception_decoration
+#: model:ir.model.fields,help:property_rent_sale.field_property_listing_request__activity_exception_decoration
+#: model:ir.model.fields,help:property_rent_sale.field_property_maintenance__activity_exception_decoration
+#: model:ir.model.fields,help:property_rent_sale.field_property_property__activity_exception_decoration
+#: model:ir.model.fields,help:property_rent_sale.field_property_sale__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء المسجل."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_link__url
+msgid "URL"
+msgstr "الرابط"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__state__unavailable
+msgid "Unavailable"
+msgstr "غير متاح"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_property__furnished__unfurnished
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "Unfurnished"
+msgstr "غير مفروش"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Urgency"
+msgstr "الاستعجال"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_maintenance__priority__3
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+msgid "Urgent"
+msgstr "عاجل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"Use the mortgage calculator, save favourites and book viewings in a few "
+"clicks."
+msgstr "استخدم حاسبة الرهن العقاري، واحفظ المفضلة، واحجز المعاينات بنقرات قليلة."
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_api_token__user_id
+#: model:res.groups,name:property_rent_sale.group_property_user
+msgid "User"
+msgstr "المستخدم"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/js/dashboard/dashboard.js:0
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "Vacant"
+msgstr "شاغرة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_search
+msgid "Vendor"
+msgstr "المورّد"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_maintenance__vendor_id
+msgid "Vendor / Technician"
+msgstr "المورّد / الفني"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Verified listings"
+msgstr "عقارات موثّقة"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "View all"
+msgstr "عرض الكل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "View all listings"
+msgstr "عرض جميع العقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+msgid "View details"
+msgstr "عرض التفاصيل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+msgid "View my maintenance requests"
+msgstr "عرض طلبات الصيانة الخاصة بي"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__state__viewing
+msgid "Viewing Scheduled"
+msgstr "تم جدولة المعاينة"
+
+#. module: property_rent_sale
+#: model:property.type,name:property_rent_sale.property_type_villa
+msgid "Villa"
+msgstr "فيلا"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__website_published
+msgid "Visible on current website"
+msgstr "مرئي على الموقع الحالي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid ""
+"We help owners, landlords, tenants and investors rent, buy and manage "
+"property with verified listings, clear contracts and responsive support."
+msgstr "نساعد الملاك والمؤجرين والمستأجرين والمستثمرين على تأجير العقارات وشرائها وإدارتها، مع عقارات موثّقة وعقود واضحة ودعم سريع."
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_inquiry__source__website
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "Website"
+msgstr "الموقع الإلكتروني"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__website_absolute_url
+msgid "Website Absolute URL"
+msgstr "الرابط المطلق للموقع"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_site_link
+msgid "Website Link"
+msgstr "رابط الموقع"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_site_page
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_page_form
+msgid "Website Page"
+msgstr "صفحة الموقع"
+
+#. module: property_rent_sale
+#: model:ir.actions.act_window,name:property_rent_sale.action_property_site_page
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_site_pages
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_page_list
+msgid "Website Pages"
+msgstr "صفحات الموقع"
+
+#. module: property_rent_sale
+#: model:ir.actions.server,name:property_rent_sale.action_property_site_setting_open
+#: model:ir.model,name:property_rent_sale.model_property_site_setting
+#: model:ir.ui.menu,name:property_rent_sale.menu_property_site_settings
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_setting_form
+msgid "Website Settings"
+msgstr "إعدادات الموقع"
+
+#. module: property_rent_sale
+#: model:ir.model,name:property_rent_sale.model_property_site_seed
+msgid "Website Starter Content"
+msgstr "المحتوى الأولي للموقع"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__website_url
+msgid "Website URL"
+msgstr "رابط الموقع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Welcome back,"
+msgstr "مرحباً بعودتك،"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "Welcome to"
+msgstr "مرحباً بك في"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__whatsapp
+msgid "WhatsApp Number"
+msgstr "رقم واتساب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "Where is the problem and when did it start?"
+msgstr "أين المشكلة ومتى بدأت؟"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "Work"
+msgstr "العمل"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__working_hours
+msgid "Working Hours"
+msgstr "ساعات العمل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "X"
+msgstr "إكس"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__x_url
+msgid "X (Twitter) URL"
+msgstr "رابط إكس (تويتر)"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__year_built
+msgid "Year Built"
+msgstr "سنة البناء"
+
+#. module: property_rent_sale
+#: model:ir.model.fields.selection,name:property_rent_sale.selection__property_contract__payment_frequency__yearly
+msgid "Yearly"
+msgstr "سنوي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_leases
+msgid "You have no lease contracts yet."
+msgstr "ليس لديك عقود إيجار بعد."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_my_maintenance
+msgid "You have not raised any requests."
+msgstr "لم تقدم أي طلبات بعد."
+
+#. module: property_rent_sale
+#. odoo-python
+#: code:addons/property_rent_sale/controllers/dashboard.py:0
+msgid "You need access to Property Rent & Sale to open this dashboard."
+msgstr "تحتاج إلى صلاحية الوصول إلى إيجار وبيع العقارات لفتح لوحة التحكم."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.prs_footer
+msgid "YouTube"
+msgstr "يوتيوب"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_site_setting__youtube_url
+msgid "YouTube URL"
+msgstr "رابط يوتيوب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid ""
+"Your contact details are shared only with qualified, verified enquirers."
+msgstr "لا تتم مشاركة بيانات التواصل الخاصة بك إلا مع مستفسرين مؤهلين وموثّقين."
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "Your full name"
+msgstr "اسمك الكامل"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.list_property_page
+msgid "Your name"
+msgstr "اسمك"
+
+#. module: property_rent_sale
+#: model:ir.model.fields,field_description:property_rent_sale.field_property_property__zip_code
+msgid "ZIP"
+msgstr "الرمز البريدي"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_page_form
+msgid "about-us"
+msgstr "من-نحن"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "active listings"
+msgstr "عقارات نشطة"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "active tenants"
+msgstr "مستأجرون نشطون"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "areas"
+msgstr "مناطق"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_site_page_form
+msgid "e.g. About us"
+msgstr "مثال: من نحن"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "e.g. Al Munsiyah"
+msgstr "مثال: المنسية"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_maintenance_new
+msgid "e.g. Kitchen tap is leaking"
+msgstr "مثال: صنبور المطبخ يتسرب"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_maintenance_form
+msgid "e.g. Kitchen tap leaking"
+msgstr "مثال: تسرّب صنبور المطبخ"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.view_property_property_form
+msgid "e.g. Sunset Tower, Flat 4B"
+msgstr "مثال: برج الغروب، شقة 4B"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "for rent"
+msgstr "للإيجار"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "for sale"
+msgstr "للبيع"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "listings"
+msgstr "عقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_card
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "m²"
+msgstr "م²"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "of"
+msgstr "من"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.home_page
+msgid "properties"
+msgstr "عقارات"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.properties_page
+msgid "results"
+msgstr "نتيجة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.portal_lease_detail
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.report_property_contract
+msgid "to"
+msgstr "إلى"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "units"
+msgstr "وحدات"
+
+#. module: property_rent_sale
+#. odoo-javascript
+#: code:addons/property_rent_sale/static/src/xml/dashboard.xml:0
+msgid "units rented"
+msgstr "وحدات مؤجرة"
+
+#. module: property_rent_sale
+#: model_terms:ir.ui.view,arch_db:property_rent_sale.property_detail_page
+msgid "· Ref"
+msgstr "· المرجع"
+

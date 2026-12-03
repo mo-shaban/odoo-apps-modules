@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <record id="view_property_inquiry_list" model="ir.ui.view">
+        <field name="name">property.inquiry.list</field>
+        <field name="model">property.inquiry</field>
+        <field name="arch" type="xml">
+            <list string="Enquiries" sample="1">
+                <field name="create_date" string="Received"/>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="phone" optional="show"/>
+                <field name="property_id"/>
+                <field name="intent" widget="badge" decoration-success="intent == 'buy'" decoration-info="intent == 'rent'"/>
+                <field name="preferred_date" optional="show"/>
+                <field name="source" optional="show"/>
+                <field name="state" widget="badge" decoration-success="state == 'closed'" decoration-info="state == 'viewing'" decoration-warning="state == 'new'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_property_inquiry_form" model="ir.ui.view">
+        <field name="name">property.inquiry.form</field>
+        <field name="model">property.inquiry</field>
+        <field name="arch" type="xml">
+            <form string="Enquiry">
+                <header>
+                    <button name="action_mark_contacted" type="object" string="Mark Contacted" class="btn-primary"
+                            invisible="state != 'new'"/>
+                    <button name="action_schedule_viewing" type="object" string="Schedule Viewing" class="btn-primary"
+                            invisible="state != 'contacted'"/>
+                    <button name="action_close" type="object" string="Close"
+                            invisible="state != 'viewing'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="new,contacted,viewing,closed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="property_id"/>
+                            <field name="partner_id"/>
+                            <field name="email"/>
+                            <field name="phone"/>
+                        </group>
+                        <group>
+                            <field name="intent"/>
+                            <field name="preferred_date"/>
+                            <field name="source"/>
+                            <field name="company_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="message" placeholder="Enquiry message"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_property_inquiry" model="ir.actions.act_window">
+        <field name="name">Enquiries</field>
+        <field name="res_model">property.inquiry</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_state': 'new'}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No enquiries yet</p>
+            <p>Enquiries sent through the website appear here.</p>
+        </field>
+    </record>
+
+    <record id="view_property_listing_request_list" model="ir.ui.view">
+        <field name="name">property.listing.request.list</field>
+        <field name="model">property.listing.request</field>
+        <field name="arch" type="xml">
+            <list string="Listing Requests" sample="1">
+                <field name="create_date" string="Received"/>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="purpose"/>
+                <field name="type_id"/>
+                <field name="district"/>
+                <field name="state" widget="badge" decoration-success="state == 'listed'" decoration-warning="state == 'new'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_property_listing_request_form" model="ir.ui.view">
+        <field name="name">property.listing.request.form</field>
+        <field name="model">property.listing.request</field>
+        <field name="arch" type="xml">
+            <form string="Listing Request">
+                <header>
+                    <button name="action_contacted" type="object" string="Mark Contacted" class="btn-primary"
+                            invisible="state != 'new'"/>
+                    <button name="action_listed" type="object" string="Mark Listed" class="btn-primary"
+                            invisible="state != 'contacted'"/>
+                    <button name="action_close" type="object" string="Close" invisible="state != 'listed'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="new,contacted,listed,closed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="email"/>
+                            <field name="phone"/>
+                            <field name="purpose"/>
+                            <field name="type_id"/>
+                        </group>
+                        <group>
+                            <field name="city"/>
+                            <field name="district"/>
+                            <field name="area"/>
+                            <field name="expected_price"/>
+                            <field name="company_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="message" placeholder="Details about the property..."/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_property_listing_request" model="ir.actions.act_window">
+        <field name="name">Listing Requests</field>
+        <field name="res_model">property.listing.request</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No listing requests yet</p>
+            <p>Owners who want to list a property on the website send requests here.</p>
+        </field>
+    </record>
+</odoo>

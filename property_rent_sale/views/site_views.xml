@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <!-- Settings (single record) -->
+    <record id="view_property_site_setting_form" model="ir.ui.view">
+        <field name="name">property.site.setting.form</field>
+        <field name="model">property.site.setting</field>
+        <field name="arch" type="xml">
+            <form string="Website Settings" create="0" delete="0">
+                <sheet>
+                    <div class="oe_title"><h1><field name="brand_name" placeholder="Brand name"/></h1></div>
+                    <notebook>
+                        <page string="Brand &amp; Footer" name="brand">
+                            <group>
+                                <group>
+                                    <field name="tagline"/>
+                                    <field name="copyright_text"/>
+                                    <field name="show_contact_in_footer"/>
+                                </group>
+                                <group>
+                                    <field name="footer_about" nolabel="0"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Contact" name="contact">
+                            <group>
+                                <group>
+                                    <field name="phone"/>
+                                    <field name="email"/>
+                                    <field name="whatsapp"/>
+                                    <field name="working_hours"/>
+                                </group>
+                                <group>
+                                    <field name="address"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Social Media" name="social">
+                            <group>
+                                <field name="facebook_url"/>
+                                <field name="x_url"/>
+                                <field name="instagram_url"/>
+                                <field name="linkedin_url"/>
+                                <field name="youtube_url"/>
+                            </group>
+                        </page>
+                        <page string="Colors" name="colors">
+                            <group string="Brand">
+                                <field name="primary_color" widget="color"/>
+                                <field name="accent_color" widget="color"/>
+                                <field name="sale_color" widget="color"/>
+                                <field name="navy_color" widget="color"/>
+                            </group>
+                            <group string="Header">
+                                <field name="header_bg_color" widget="color"/>
+                                <field name="header_text_color" widget="color"/>
+                            </group>
+                            <group string="Footer">
+                                <field name="footer_bg_color" widget="color"/>
+                                <field name="footer_text_color" widget="color"/>
+                                <field name="footer_link_color" widget="color"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_property_site_setting_open" model="ir.actions.server">
+        <field name="name">Website Settings</field>
+        <field name="model_id" ref="model_property_site_setting"/>
+        <field name="state">code</field>
+        <field name="code">action = env['property.site.setting'].get_site().get_formview_action()</field>
+    </record>
+
+    <!-- Links -->
+    <record id="view_property_site_link_list" model="ir.ui.view">
+        <field name="name">property.site.link.list</field>
+        <field name="model">property.site.link</field>
+        <field name="arch" type="xml">
+            <list string="Links" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="url"/>
+                <field name="location"/>
+                <field name="open_in_new_tab" optional="show"/>
+                <field name="active" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_property_site_link" model="ir.actions.act_window">
+        <field name="name">Navigation &amp; Footer Links</field>
+        <field name="res_model">property.site.link</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a link</p>
+            <p>Header links appear in the top menu. Footer links appear in the footer columns.</p>
+        </field>
+    </record>
+
+    <!-- Pages -->
+    <record id="view_property_site_page_list" model="ir.ui.view">
+        <field name="name">property.site.page.list</field>
+        <field name="model">property.site.page</field>
+        <field name="arch" type="xml">
+            <list string="Website Pages">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="slug"/>
+                <field name="show_contact" optional="show"/>
+                <field name="active" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_property_site_page_form" model="ir.ui.view">
+        <field name="name">property.site.page.form</field>
+        <field name="model">property.site.page</field>
+        <field name="arch" type="xml">
+            <form string="Website Page">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_page" type="object" class="oe_stat_button" icon="fa-globe">
+                            <span>View on website</span>
+                        </button>
+                    </div>
+                    <div class="oe_title"><h1><field name="name" placeholder="e.g. About us"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="slug" placeholder="about-us"/>
+                            <field name="show_contact"/>
+                        </group>
+                        <group>
+                            <field name="meta_description"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <field name="body" widget="html" options="{'codeview': true}"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_property_site_page" model="ir.actions.act_window">
+        <field name="name">Website Pages</field>
+        <field name="res_model">property.site.page</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create a page</p>
+            <p>Pages such as About us, Contact or Privacy Policy appear at /p/&lt;address&gt;.</p>
+        </field>
+    </record>
+</odoo>

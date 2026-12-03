@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Property Rent & Sale. See LICENSE file for full copyright and licensing details. -->
+<odoo>
+    <record id="view_property_maintenance_list" model="ir.ui.view">
+        <field name="name">property.maintenance.list</field>
+        <field name="model">property.maintenance</field>
+        <field name="arch" type="xml">
+            <list string="Maintenance Requests" sample="1">
+                <field name="ref"/>
+                <field name="priority" widget="priority" optional="show"/>
+                <field name="name"/>
+                <field name="property_id"/>
+                <field name="partner_id" optional="show"/>
+                <field name="vendor_id" optional="show"/>
+                <field name="date_request" optional="hide"/>
+                <field name="cost" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'" decoration-info="state == 'in_progress'" decoration-muted="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_property_maintenance_form" model="ir.ui.view">
+        <field name="name">property.maintenance.form</field>
+        <field name="model">property.maintenance</field>
+        <field name="arch" type="xml">
+            <form string="Maintenance Request">
+                <header>
+                    <button name="action_start" type="object" string="Start" class="btn-primary"
+                            invisible="state != 'new'"/>
+                    <button name="action_done" type="object" string="Mark Done" class="btn-primary"
+                            invisible="state != 'in_progress'"/>
+                    <button name="action_cancel" type="object" string="Cancel request" class="btn-link text-danger"
+                            invisible="state not in ('new', 'in_progress')"
+                            confirm="Cancel this maintenance request?"/>
+                    <button name="action_reset_to_new" type="object" string="Reopen"
+                            invisible="state not in ('done', 'cancelled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="new,in_progress,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="e.g. Kitchen tap leaking"/></h1>
+                        <h3><field name="ref" readonly="1"/></h3>
+                    </div>
+                    <group>
+                        <group string="Request">
+                            <field name="property_id"/>
+                            <field name="contract_id"/>
+                            <field name="partner_id"/>
+                            <field name="priority" widget="priority"/>
+                            <field name="date_request"/>
+                            <field name="date_done" invisible="not date_done"/>
+                        </group>
+                        <group string="Work">
+                            <field name="vendor_id"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="cost"/>
+                            <field name="company_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="description" placeholder="Describe the problem and the work required..."/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_property_maintenance_search" model="ir.ui.view">
+        <field name="name">property.maintenance.search</field>
+        <field name="model">property.maintenance</field>
+        <field name="arch" type="xml">
+            <search string="Maintenance">
+                <field name="name"/>
+                <field name="ref"/>
+                <field name="property_id"/>
+                <field name="partner_id"/>
+                <field name="vendor_id"/>
+                <separator/>
+                <filter string="Open" name="open" domain="[('state', 'in', ('new', 'in_progress'))]"/>
+                <filter string="Urgent" name="urgent" domain="[('priority', '=', '3')]"/>
+                <group>
+                    <filter string="Property" name="group_property" context="{'group_by': 'property_id'}"/>
+                    <filter string="Vendor" name="group_vendor" context="{'group_by': 'vendor_id'}"/>
+                    <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_property_maintenance" model="ir.actions.act_window">
+        <field name="name">Maintenance</field>
+        <field name="res_model">property.maintenance</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_property_maintenance_search"/>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No maintenance requests</p>
+            <p>Log repairs and service visits, assign a vendor and track the cost.</p>
+        </field>
+    </record>
+</odoo>
